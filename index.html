@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صيدلية دعاء - الزهور، بورسعيد</title>
-<meta name="description" content="صيدلية دعاء في الزهور، بورسعيد. اطلب احتياجك من الموقع وشوف معاينة رسالة الطلب.">
+<meta name="description" content="صيدلية دعاء في الزهور، بورسعيد. أصناف مقسمة أقسام، عروض، ولوحة إدارة تجريبية.">
 <meta name="theme-color" content="#0b5d46">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d46'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff'/%3E%3C/svg%3E">
@@ -19,6 +19,8 @@
     --line:#dfeae4;
     --amber:#8a5a00;
     --amber-bg:#fff4d6;
+    --red:#b3261e;
+    --red-bg:#fff0ee;
     --white:#fff;
     --radius:20px;
     --shadow:0 10px 30px rgba(11,93,70,.09);
@@ -47,41 +49,23 @@
 
   /* ---------- HERO ---------- */
   .hero{
-    position:relative;
-    overflow:hidden;
-    border-radius:26px;
+    position:relative;overflow:hidden;border-radius:26px;
     background:linear-gradient(150deg,#0b5d46 0%, #0f7a5c 55%, #14996f 100%);
-    color:#fff;
-    padding:22px 20px 20px;
-    box-shadow:0 18px 40px rgba(11,93,70,.22);
+    color:#fff;padding:22px 20px 20px;box-shadow:0 18px 40px rgba(11,93,70,.22);
   }
-  .hero::after{
-    content:"";position:absolute;inset:auto -60px -110px auto;width:260px;height:260px;border-radius:50%;
-    background:rgba(255,255,255,.07);
-  }
+  .hero::after{content:"";position:absolute;inset:auto -60px -110px auto;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.07)}
   .hero-top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:12px}
-  .logo{
-    width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.16);
-    display:grid;place-items:center;flex:0 0 auto;border:1px solid rgba(255,255,255,.25)
-  }
+  .logo{width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.16);display:grid;place-items:center;flex:0 0 auto;border:1px solid rgba(255,255,255,.25)}
   .logo svg{width:30px;height:30px}
   .kicker{font-size:13px;opacity:.85;letter-spacing:.3px}
   h1{font-size:clamp(26px,7vw,36px);font-weight:800}
-  .status{
-    display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;
-    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
-    padding:6px 12px;border-radius:999px;white-space:nowrap
-  }
+  .status{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 12px;border-radius:999px;white-space:nowrap}
   .dot{width:8px;height:8px;border-radius:50%;background:#8ef0b8;box-shadow:0 0 0 4px rgba(142,240,184,.2)}
   .dot.off{background:#ffd166;box-shadow:0 0 0 4px rgba(255,209,102,.18)}
   .hero p.tag{margin-top:10px;font-size:15px;opacity:.94;max-width:34ch}
   .hero-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;
-    padding:13px 18px;border-radius:14px;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease
-  }
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;padding:13px 18px;border-radius:14px;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease}
   .btn:active{transform:scale(.985)}
   .btn-light{background:#fff;color:var(--green)}
   .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
@@ -89,89 +73,62 @@
 
   /* ---------- INFO STRIP ---------- */
   .info{display:grid;gap:12px;margin-top:14px;grid-template-columns:1fr}
-  .info .card{
-    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
-    padding:14px 16px;display:flex;gap:12px;align-items:flex-start;box-shadow:var(--shadow)
-  }
-  .info .ico{
-    width:40px;height:40px;flex:0 0 auto;border-radius:13px;background:var(--mint);
-    display:grid;place-items:center;color:var(--green)
-  }
+  .info .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:flex;gap:12px;align-items:flex-start;box-shadow:var(--shadow)}
+  .info .ico{width:40px;height:40px;flex:0 0 auto;border-radius:13px;background:var(--mint);display:grid;place-items:center;color:var(--green)}
   .info .ico svg{width:21px;height:21px}
   .info h3{font-size:14px;color:var(--muted);font-weight:600}
   .info .val{font-size:15.5px;font-weight:700}
   .info a.val{color:var(--green);text-decoration:none;border-bottom:1px dashed rgba(11,93,70,.35)}
 
-  /* ---------- SECTION ---------- */
+  /* ---------- SECTION HEADINGS ---------- */
   section{margin-top:26px}
   .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
   h2{font-size:clamp(19px,5vw,23px);font-weight:800}
   .hint{font-size:12.5px;color:var(--muted)}
-  .note{
-    margin-top:10px;background:var(--amber-bg);color:var(--amber);border:1px solid #f3e0ab;
-    border-radius:14px;padding:10px 13px;font-size:13px;font-weight:600;display:flex;gap:8px;align-items:flex-start
-  }
+  .note{margin-top:10px;background:var(--amber-bg);color:var(--amber);border:1px solid #f3e0ab;border-radius:14px;padding:10px 13px;font-size:13px;font-weight:600;display:flex;gap:8px;align-items:flex-start}
   .note svg{width:17px;height:17px;flex:0 0 auto;margin-top:3px}
 
-  /* ---------- TOOLBAR: SEARCH + CHIPS ---------- */
+  /* ---------- TOOLBAR: SEARCH + SECTION CHIPS ---------- */
   .toolbar{margin-top:14px}
   .search{position:relative}
-  .search input{
-    font-family:inherit;font-size:15px;color:var(--ink);width:100%;
-    padding:13px 44px 13px 42px;border:1.5px solid var(--line);border-radius:16px;background:#fff;
-    box-shadow:0 6px 16px rgba(11,93,70,.06)
-  }
+  .search input{font-family:inherit;font-size:15px;color:var(--ink);width:100%;padding:13px 44px 13px 42px;border:1.5px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 6px 16px rgba(11,93,70,.06)}
   .search input:focus{outline:0;border-color:var(--green-2);box-shadow:0 0 0 4px rgba(15,122,92,.12)}
   .search .mag{position:absolute;top:50%;right:14px;transform:translateY(-50%);width:19px;height:19px;color:var(--muted);pointer-events:none}
-  .search .clr{
-    position:absolute;top:50%;left:8px;transform:translateY(-50%);border:0;background:transparent;
-    color:var(--muted);font:inherit;font-size:12px;font-weight:700;cursor:pointer;padding:8px;display:none
-  }
+  .search .clr{position:absolute;top:50%;left:8px;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:700;cursor:pointer;padding:8px;display:none}
   .search.has-q .clr{display:block}
   .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
-  .chip{
-    flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
-    padding:8px 14px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap;
-    transition:background .12s ease,color .12s ease,border-color .12s ease
-  }
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+  .chip svg{width:15px;height:15px;opacity:.85}
   .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
-  .chips.cats{padding-top:8px}
-  .chips.cats .chip{font-size:12.5px;padding:7px 12px;background:var(--mint);border-color:#cfe6db;color:#1d4437}
-  .chips.cats .chip[aria-pressed="true"]{background:#1d4437;border-color:#1d4437;color:#fff}
   .count{margin-top:10px;font-size:12.5px;color:var(--muted);font-weight:600}
 
-  /* ---------- ITEM CARDS ---------- */
-  .items{display:grid;gap:10px;margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-  .item{
-    background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;
-    box-shadow:0 6px 18px rgba(11,93,70,.07);cursor:pointer;text-align:right;font:inherit;color:inherit;
-    display:flex;flex-direction:column;gap:7px;transition:transform .12s ease, box-shadow .12s ease
-  }
+  /* ---------- SECTION BLOCK + ITEM CARDS ---------- */
+  .block{margin-top:18px}
+  .block-head{display:flex;align-items:center;gap:9px;margin:0 2px 8px}
+  .block-head .ico{width:30px;height:30px;border-radius:10px;background:var(--mint);display:grid;place-items:center;color:var(--green);flex:0 0 auto}
+  .block-head .ico svg{width:17px;height:17px}
+  .block-head h3{font-size:15.5px;font-weight:800}
+  .block-head .cnt{font-size:11.5px;color:var(--muted);font-weight:700;background:#eef6f2;border-radius:999px;padding:1px 8px}
+  .block-head .off{margin-inline-start:auto;font-size:10.5px;font-weight:800;color:var(--red);background:var(--red-bg);border:1px solid #f6c9c2;border-radius:999px;padding:1px 8px;white-space:nowrap}
+  .items{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 6px 18px rgba(11,93,70,.07);cursor:pointer;text-align:right;font:inherit;color:inherit;display:flex;flex-direction:column;gap:7px;position:relative;transition:transform .12s ease, box-shadow .12s ease}
   .item:active{transform:scale(.98)}
   .item:focus-visible{outline:3px solid rgba(15,122,92,.35);outline-offset:2px}
-  .thumb{
-    position:relative;aspect-ratio:1/1;border-radius:12px;overflow:hidden;display:grid;place-items:center;
-    background:linear-gradient(145deg,hsl(var(--h) 60% 93%),hsl(var(--h) 52% 84%))
-  }
+  .thumb{position:relative;aspect-ratio:1/1;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(145deg,hsl(var(--h) 60% 93%),hsl(var(--h) 52% 84%))}
   .thumb svg.ico{width:44%;height:44%;color:hsl(var(--h) 42% 30%);opacity:.9}
   .thumb .letter{position:absolute;bottom:3px;left:7px;font-size:12px;font-weight:800;color:hsl(var(--h) 42% 30%);opacity:.45}
   .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-  .item h3{
-    font-size:13px;font-weight:700;line-height:1.5;
-    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em
-  }
+  .item h3{font-size:13px;font-weight:700;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
   .pr{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;margin-top:auto}
   .pr b{color:var(--green);font-size:15px;font-weight:800}
   .pr small{font-size:10.5px;color:var(--muted);font-weight:600}
+  .pr s{color:var(--muted);font-size:11.5px;font-weight:600}
   .pr em{font-style:normal;font-size:9.5px;font-weight:800;color:var(--amber);background:var(--amber-bg);border:1px solid #f3e0ab;border-radius:999px;padding:1px 6px;margin-inline-start:auto}
-  .empty{
-    margin-top:14px;border:1.5px dashed #b9d6c9;background:rgba(232,245,239,.7);border-radius:16px;
-    padding:18px;text-align:center;font-size:14px;color:#1d4437;font-weight:600
-  }
+  .pr .off-badge{font-style:normal;font-size:9.5px;font-weight:800;color:#fff;background:var(--red);border-radius:999px;padding:1px 7px}
+  .badge-corner{position:absolute;top:12px;right:12px;z-index:2;font-size:10px;font-weight:800;color:#fff;background:var(--red);border-radius:999px;padding:2px 8px;box-shadow:0 4px 10px rgba(179,38,30,.28)}
+  .empty{margin-top:14px;border:1.5px dashed #b9d6c9;background:rgba(232,245,239,.7);border-radius:16px;padding:18px;text-align:center;font-size:14px;color:#1d4437;font-weight:600}
   .empty[hidden]{display:none}
-  .more{display:flex;justify-content:center;margin-top:14px}
-  .more button{border:1.5px solid #cfe6db;background:#fff;color:var(--green);border-radius:14px;padding:12px 20px;font:inherit;font-weight:800;font-size:14px;cursor:pointer}
   .adm-link{margin:16px 0 0;text-align:center;font-size:13px}
   .adm-link a{color:var(--green);font-weight:800;text-decoration:none;border-bottom:1px dashed rgba(11,93,70,.35)}
 
@@ -179,26 +136,16 @@
   .sheet-wrap{position:fixed;inset:0;z-index:60;display:none}
   .sheet-wrap.open{display:block}
   .sheet-bg{position:absolute;inset:0;background:rgba(6,28,22,.48)}
-  .sheet{
-    position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;
-    background:#fff;border-radius:24px 24px 0 0;padding:16px 16px calc(22px + env(safe-area-inset-bottom));
-    box-shadow:0 -18px 40px rgba(6,28,22,.28);animation:up .2s ease
-  }
+  .sheet{position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:#fff;border-radius:24px 24px 0 0;padding:16px 16px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -18px 40px rgba(6,28,22,.28);animation:up .2s ease}
   @keyframes up{from{transform:translateY(18px);opacity:.55}to{transform:none;opacity:1}}
   .sheet-grip{width:44px;height:5px;border-radius:99px;background:#d8e6df;margin:0 auto 12px}
-  .sheet-close{
-    position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);
-    background:#fff;color:var(--muted);font:inherit;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center
-  }
+  .sheet-close{position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--muted);font:inherit;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
   .sheet-head{display:flex;gap:12px;align-items:flex-start;padding-inline-start:44px}
   .sheet-head .thumb{width:86px;height:86px;flex:0 0 auto;aspect-ratio:auto;border-radius:14px}
   .sheet-head .kind{font-size:11.5px;font-weight:800;color:var(--green);background:var(--mint);border-radius:999px;padding:2px 9px;display:inline-block}
   .sheet-head h2{font-size:18px;margin-top:5px}
   .sheet-head .pr{margin-top:6px}
-  .sample-banner{
-    margin-top:14px;background:var(--amber-bg);border:2px solid #e8c97e;color:#6b4a00;border-radius:15px;
-    padding:11px 13px;font-size:13px;font-weight:800;display:flex;gap:9px;align-items:flex-start;line-height:1.6
-  }
+  .sample-banner{margin-top:14px;background:var(--amber-bg);border:2px solid #e8c97e;color:#6b4a00;border-radius:15px;padding:11px 13px;font-size:13px;font-weight:800;display:flex;gap:9px;align-items:flex-start;line-height:1.6}
   .sample-banner svg{width:20px;height:20px;flex:0 0 auto;margin-top:2px}
   .fields{margin-top:12px;display:grid;gap:9px}
   .frow{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fbfdfc}
@@ -209,79 +156,80 @@
   .sheet-foot svg{width:16px;height:16px;flex:0 0 auto;margin-top:3px}
 
   /* ---------- ORDER ---------- */
-  .order{
-    background:var(--white);border:1px solid var(--line);border-radius:26px;
-    padding:18px 16px 16px;box-shadow:var(--shadow)
-  }
+  .order{background:var(--white);border:1px solid var(--line);border-radius:26px;padding:18px 16px 16px;box-shadow:var(--shadow)}
   .order .lead{color:var(--muted);font-size:13.5px;margin-top:4px}
   form{margin-top:14px;display:grid;gap:12px}
   .field{display:grid;gap:6px}
   label{font-size:13.5px;font-weight:700}
-  label span{color:#b3261e}
-  input,textarea,select{
-    font-family:inherit;font-size:15.5px;color:var(--ink);
-    padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fbfdfc;width:100%;
-    transition:border-color .15s ease, box-shadow .15s ease
-  }
+  label span{color:var(--red)}
+  input,textarea,select{font-family:inherit;font-size:15.5px;color:var(--ink);padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fbfdfc;width:100%;transition:border-color .15s ease, box-shadow .15s ease}
   input:focus,textarea:focus,select:focus{outline:0;border-color:var(--green-2);box-shadow:0 0 0 4px rgba(15,122,92,.12);background:#fff}
   textarea{min-height:96px;resize:vertical}
-  .err{font-size:12.5px;color:#b3261e;font-weight:600;display:none}
+  .err{font-size:12.5px;color:var(--red);font-weight:600;display:none}
   .err.show{display:block}
   .btn-main{background:var(--green);color:#fff;width:100%;padding:15px;font-size:16px;border-radius:16px;box-shadow:0 10px 22px rgba(11,93,70,.25)}
   .fine{font-size:12px;color:var(--muted);text-align:center;margin-top:2px}
 
   /* ---------- ADMIN PANEL ---------- */
-  .admin{
-    background:#fff;border:1px solid var(--line);border-radius:26px;padding:16px;box-shadow:var(--shadow)
-  }
+  .admin{background:#fff;border:1px solid var(--line);border-radius:26px;padding:16px;box-shadow:var(--shadow)}
   .admin-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
   .badge-demo{font-size:11px;font-weight:800;color:var(--amber);background:var(--amber-bg);border:1px solid #f3e0ab;border-radius:999px;padding:3px 9px;white-space:nowrap}
   .admin .lead{color:var(--muted);font-size:13px;margin-top:6px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .stat{background:#f7fbf9;border:1px solid var(--line);border-radius:14px;padding:9px 10px;text-align:center}
+  .stat b{display:block;font-size:19px;font-weight:800;color:var(--green);line-height:1.3}
+  .stat span{font-size:11px;color:var(--muted);font-weight:700}
+  .panel-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+  .panel-title h3{font-size:15px;font-weight:800}
+  .panel-title .sub{font-size:12px;color:var(--muted);font-weight:600}
   .photo-pick{display:flex;gap:12px;align-items:center}
-  .photo-pick .prev{
-    width:66px;height:66px;border-radius:14px;border:1.5px dashed #b9d6c9;background:var(--mint);
-    display:grid;place-items:center;overflow:hidden;flex:0 0 auto;color:var(--green)
-  }
+  .photo-pick .prev{width:66px;height:66px;border-radius:14px;border:1.5px dashed #b9d6c9;background:var(--mint);display:grid;place-items:center;overflow:hidden;flex:0 0 auto;color:var(--green)}
   .photo-pick .prev svg{width:24px;height:24px}
   .photo-pick .prev img{width:100%;height:100%;object-fit:cover}
-  .file-btn{
-    display:inline-flex;align-items:center;gap:8px;border:1.5px solid #cfe6db;background:var(--mint);color:var(--green);
-    border-radius:12px;padding:10px 14px;font-size:13.5px;font-weight:800;cursor:pointer
-  }
+  .file-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #cfe6db;background:var(--mint);color:var(--green);border-radius:12px;padding:10px 14px;font-size:13.5px;font-weight:800;cursor:pointer;position:relative}
   .file-btn input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
   .two{display:grid;gap:12px;grid-template-columns:1fr 1fr}
   .seg{display:flex;gap:8px;flex-wrap:wrap}
-  .seg label{
-    display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:999px;
-    padding:9px 14px;font-size:13.5px;font-weight:700;cursor:pointer;background:#fff
-  }
+  .seg label{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;font-size:13.5px;font-weight:700;cursor:pointer;background:#fff}
   .seg input{position:absolute;opacity:0;width:1px;height:1px}
   .seg label:has(input:checked){background:var(--green);border-color:var(--green);color:#fff}
   .adm-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
   .adm-actions .btn-main{width:auto;flex:1;min-width:150px;padding:13px 18px;font-size:15px}
   .btn-quiet{border:1.5px solid var(--line);background:#fff;color:var(--muted);border-radius:14px;padding:13px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
-  .toast{
-    margin-top:10px;background:#e8f5ef;border:1px solid #b9d6c9;color:#0b5d46;border-radius:13px;
-    padding:10px 13px;font-size:13px;font-weight:800;display:none
-  }
+  .toast{margin-top:10px;background:#e8f5ef;border:1px solid #b9d6c9;color:#0b5d46;border-radius:13px;padding:10px 13px;font-size:13px;font-weight:800;display:none}
   .toast.show{display:block}
-  .toast.bad{background:#fff5f4;border-color:#f3c6c2;color:#b3261e}
-  .adm-list-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
-  .adm-list-head h3{font-size:15px;font-weight:800}
-  .adm-list{display:grid;gap:8px;margin-top:10px;max-height:440px;overflow:auto;padding-inline-end:2px}
-  .adm-row{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:7px;background:#fbfdfc}
-  .adm-row .thumb{width:46px;height:46px;flex:0 0 auto;aspect-ratio:auto;border-radius:11px}
-  .adm-row .thumb svg.ico{width:22px;height:22px}
-  .adm-row .nm{flex:1;min-width:0;font-size:13px;font-weight:700;line-height:1.45}
-  .adm-row .nm small{display:block;color:var(--muted);font-weight:600;font-size:11px}
+  .toast.bad{background:var(--red-bg);border-color:#f3c6c2;color:var(--red)}
+
+  /* offers */
+  .off-list{display:grid;gap:8px;margin-top:10px}
+  .off-row{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:#fbfdfc}
+  .off-row .nm{flex:1;min-width:0;font-size:13px;font-weight:700;line-height:1.4}
+  .off-row .nm small{display:block;color:var(--muted);font-weight:600;font-size:11px}
+  .off-row input[type=number]{width:66px;padding:8px 6px;text-align:center;font-size:14px;font-weight:800;border-radius:10px;flex:0 0 auto}
+  .off-row .mini{flex:0 0 auto}
+  .off-row.on{background:#fff7f6;border-color:#f6c9c2}
   .mini{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;color:var(--green);flex:0 0 auto}
-  .mini.del{color:#b3261e;border-color:#f3c6c2;background:#fff5f4}
+  .mini.del{color:var(--red);border-color:#f3c6c2;background:var(--red-bg)}
+  .mini.off{color:#8a5a00;border-color:#f3e0ab;background:var(--amber-bg)}
+  .mini.on{background:var(--green);border-color:var(--green);color:#fff}
+
+  /* admin list */
+  .adm-search{margin-top:10px}
+  .adm-search input{padding:11px 13px;font-size:14px;border-radius:12px}
+  .adm-list{display:grid;gap:8px;margin-top:10px;max-height:460px;overflow:auto;padding-inline-end:2px}
+  .adm-row{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:14px;padding:7px;background:#fbfdfc;flex-wrap:wrap}
+  .adm-row .thumb{width:44px;height:44px;flex:0 0 auto;aspect-ratio:auto;border-radius:11px}
+  .adm-row .thumb svg.ico{width:21px;height:21px}
+  .adm-row .nm{flex:1;min-width:110px;font-size:12.5px;font-weight:700;line-height:1.45}
+  .adm-row .nm small{display:block;color:var(--muted);font-weight:600;font-size:10.5px}
+  .adm-row .nm small s{color:var(--muted)}
+  .adm-row .nm small .d{color:var(--red);font-weight:800}
+  .adm-disc{display:none;align-items:center;gap:6px;width:100%;padding-top:6px;border-top:1px dashed var(--line)}
+  .adm-disc.show{display:flex}
+  .adm-disc input{width:70px;padding:7px;font-size:13px;font-weight:800;text-align:center;border-radius:10px}
 
   /* ---------- DEMO + FOOTER ---------- */
-  .demo{
-    margin-top:22px;border:1.5px dashed #b9d6c9;background:rgba(232,245,239,.75);
-    border-radius:20px;padding:14px 16px;display:flex;gap:11px;align-items:flex-start
-  }
+  .demo{margin-top:22px;border:1.5px dashed #b9d6c9;background:rgba(232,245,239,.75);border-radius:20px;padding:14px 16px;display:flex;gap:11px;align-items:flex-start}
   .demo svg{width:20px;height:20px;color:var(--green);flex:0 0 auto;margin-top:2px}
   .demo p{font-size:13.5px;color:#1d4437}
   .demo b{color:var(--green)}
@@ -289,12 +237,7 @@
   footer a{color:var(--green);font-weight:800;text-decoration:none;border-bottom:1px dashed rgba(11,93,70,.35)}
 
   /* ---------- STICKY BAR ---------- */
-  .bar{
-    position:fixed;left:0;right:0;bottom:0;z-index:20;
-    background:rgba(255,255,255,.94);
-    border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-    display:flex;gap:10px;justify-content:center
-  }
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.94);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center}
   .bar .btn{flex:1;max-width:420px;font-size:15px;padding:13px 10px}
   .bar .call{background:var(--mint);color:var(--green)}
   .bar .order-btn{background:var(--green);color:#fff}
@@ -322,7 +265,7 @@
 </head>
 <body>
 
-<div class="demo-strip">نموذج تجريبي (ديمو) — الأسعار والمواعيد والتفاصيل الطبية أمثلة، والطلب مش بيتبعت لحد.</div>
+<div class="demo-strip">نموذج تجريبي (ديمو) — الأسعار والمواعيد والتفاصيل الطبية أمثلة، والعروض تجريبية، والطلب مش بيتبعت لحد.</div>
 <div class="wrap">
 
   <header class="hero">
@@ -338,7 +281,7 @@
       </div>
       <div class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">جاري التحقق…</span></div>
     </div>
-    <p class="tag">كل اللي محتاجه البيت من دواء ومستلزمات، قدامك في الزهور. اتفرج على الأصناف، واكتب طلبك وشوف معاينة الرسالة.</p>
+    <p class="tag">كل اللي محتاجه البيت من دوا ومستلزمات، مقسّم أقسام. اختار القسم، دوس على الصنف، وشوف التفاصيل والسعر والعروض.</p>
     <div class="hero-actions">
       <a class="btn btn-light" href="tel:+201277723658">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -346,7 +289,7 @@
       </a>
       <a class="btn btn-ghost" href="#items">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
-        شوف الأصناف
+        شوف الأقسام
       </a>
     </div>
   </header>
@@ -378,31 +321,26 @@
 
   <section id="items">
     <div class="sec-head">
-      <h2>الأصناف</h2>
-      <span class="hint">دوس على أي صنف تشوف تفاصيله</span>
+      <h2>الأقسام</h2>
+      <span class="hint">اختار قسم، وبعدين دوس على أي صنف</span>
     </div>
     <div class="note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>الأسعار اللي تحت دي أمثلة توضيحية بس، مش أسعار الصيدلية. السعر الحقيقي بيتأكد من الصيدلية.</span>
+      <span>الأسعار والعروض اللي تحت دي أمثلة توضيحية بس، مش أسعار الصيدلية. السعر الحقيقي بيتأكد من الصيدلية.</span>
     </div>
 
     <div class="toolbar">
       <div class="search" id="searchBox">
         <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="دوّر على صنف… (مثال: بنادول، شاش، فيتامين)" aria-label="بحث في الأصناف">
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="دوّر على صنف… (مثال: بنادول، شامبو، فيتامين)" aria-label="بحث في الأصناف">
         <button class="clr" id="qClear" type="button">مسح</button>
       </div>
-      <div class="chips" id="typeChips" role="group" aria-label="نوع الصنف">
-        <button class="chip" type="button" data-type="all" aria-pressed="true">الكل</button>
-        <button class="chip" type="button" data-type="med" aria-pressed="false">أدوية</button>
-        <button class="chip" type="button" data-type="sup" aria-pressed="false">مستلزمات</button>
-      </div>
-      <div class="chips cats" id="catChips" role="group" aria-label="الأقسام"></div>
+      <div class="chips" id="secChips" role="group" aria-label="أقسام الموقع"></div>
       <div class="count" id="count" aria-live="polite"></div>
     </div>
 
-    <div class="items" id="grid"></div>
-    <div class="empty" id="empty" hidden>مفيش صنف بالاسم ده. جرّب كلمة تانية أو اضغط "الكل".</div>
+    <div id="sections"></div>
+    <div class="empty" id="empty" hidden>مفيش صنف بالاسم ده. جرّب كلمة تانية أو اضغط "كل الأقسام".</div>
     <p class="adm-link"><a href="#admin">لوحة إدارة الأصناف (ديمو) ←</a></p>
   </section>
 
@@ -423,7 +361,7 @@
         </div>
         <div class="field">
           <label for="need">محتاج إيه؟ <span>*</span></label>
-          <textarea id="need" name="need" placeholder="مثال: علبة بنادول، شاش، وفيتامين سي" required></textarea>
+          <textarea id="need" name="need" placeholder="مثال: علبة بنادول، شامبو، وفيتامين سي" required></textarea>
           <div class="err" id="needErr">اكتب محتاج إيه عشان الصيدلية تجهزه.</div>
         </div>
         <button class="btn btn-main" type="submit">
@@ -442,18 +380,33 @@
   <section id="admin">
     <div class="admin">
       <div class="admin-head">
-        <h2>لوحة إدارة الأصناف</h2>
+        <h2>لوحة إدارة الصيدلية</h2>
         <span class="badge-demo">ديمو — بيانات المتصفح بس</span>
       </div>
-      <p class="lead">دي الشاشة اللي الصيدلي هيضيف منها الأصناف بنفسه: صورة، اسم، سعر، وقسم، وتفاصيل. أي صنف تضيفه بيظهر فورًا في شبكة الأصناف فوق. كل حاجة هنا بتتخزن في المتصفح بس، ومفيش أي حاجة بتتبعت لأي مكان.</p>
+      <p class="lead">من هنا الصيدلي يشوف كل الأصناف في مكان واحد، يضيف ويشيل، ويعمل خصم على صنف أو على قسم كامل. أي تغيير بيظهر فورًا في الموقع فوق، وكل حاجة بتتخزن في المتصفح بس.</p>
 
-      <div class="adm-list-head">
-        <h3>الأصناف في الموقع (<span id="admCount">0</span>)</h3>
-        <button class="btn-quiet" type="button" id="admReset" style="padding:8px 12px;font-size:12.5px">رجّع الأصناف التجريبية</button>
+      <div class="stats">
+        <div class="stat"><b id="stItems">0</b><span>صنف في الموقع</span></div>
+        <div class="stat"><b id="stSecs">0</b><span>قسم</span></div>
+        <div class="stat"><b id="stOffers">0</b><span>عرض شغال</span></div>
+      </div>
+
+      <div class="panel-title">
+        <h3>العروض والخصومات</h3>
+        <span class="sub">خصم على قسم كامل أو على صنف واحد</span>
+      </div>
+      <div class="off-list" id="offList"></div>
+
+      <div class="panel-title">
+        <h3>كل الأصناف</h3>
+        <span class="sub">مراقبة وإدارة</span>
+      </div>
+      <div class="adm-search">
+        <input id="admQ" type="search" autocomplete="off" placeholder="دوّر على صنف بالاسم…" aria-label="بحث في لوحة الإدارة">
       </div>
       <div class="adm-list" id="admList"></div>
 
-      <div class="adm-list-head"><h3 id="admFormTitle">ضيف صنف جديد</h3></div>
+      <div class="panel-title"><h3 id="admFormTitle">ضيف صنف جديد</h3></div>
       <form id="admForm" novalidate>
         <input type="hidden" id="admId" value="">
         <div class="photo-pick">
@@ -473,7 +426,7 @@
         <div class="two">
           <div class="field">
             <label for="admName">اسم الصنف <span>*</span></label>
-            <input id="admName" type="text" placeholder="مثال: بنادول 500 مجم" required>
+            <input id="admName" type="text" placeholder="مثال: بنادول" required>
           </div>
           <div class="field">
             <label for="admPrice">السعر (ج.م) <span>*</span></label>
@@ -498,14 +451,14 @@
           <div class="field"><label for="admDesc">وصف قصير <span>*</span></label><input id="admDesc" type="text" placeholder="مثال: مسكن وخافض حرارة"></div>
           <div class="field"><label for="admDose">الجرعة</label><input id="admDose" type="text" placeholder="مثال: قرص كل ٦ ساعات"></div>
           <div class="field"><label for="admSe">الأعراض الجانبية</label><input id="admSe" type="text" placeholder="مثال: نعاس خفيف"></div>
-          <div class="field"><label for="admNo">مين ممنوع ياخده</label><input id="admNo" type="text" placeholder="مثال: لمن عنده حساسية من مكوناته"></div>
+          <div class="field"><label for="admNo">مين ممنوع ياخده</label><input id="admNo" type="text" placeholder="مثال: حساسية من مكوناته"></div>
           <div class="field"><label for="admMax">أقصى حد في اليوم</label><input id="admMax" type="text" placeholder="مثال: ٤ أقراص"></div>
         </div>
 
         <div id="admSupFields" hidden>
-          <div class="field"><label for="admDesc2">وصف <span>*</span></label><input id="admDesc2" type="text" placeholder="مثال: شاش معقم للجروح"></div>
-          <div class="field"><label for="admSize">المقاس أو الكمية</label><input id="admSize" type="text" placeholder="مثال: علبة ١٠ قطع ١٠×١٠ سم"></div>
-          <div class="field"><label for="admUse">طريقة الاستخدام</label><input id="admUse" type="text" placeholder="مثال: تحط الشاش على الجرح وتلزقه بلاصق"></div>
+          <div class="field"><label for="admDesc2">وصف <span>*</span></label><input id="admDesc2" type="text" placeholder="مثال: شامبو ضد القشرة"></div>
+          <div class="field"><label for="admSize">المقاس أو الكمية</label><input id="admSize" type="text" placeholder="مثال: زجاجة ٤٠٠ مل"></div>
+          <div class="field"><label for="admUse">طريقة الاستخدام</label><input id="admUse" type="text" placeholder="مثال: على الشعر المبلول ثم شطف"></div>
         </div>
 
         <div class="adm-actions">
@@ -514,13 +467,12 @@
         </div>
         <div class="toast" id="admToast" role="status"></div>
       </form>
-
     </div>
   </section>
 
   <div class="demo">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg>
-    <p><b>ده نموذج تجريبي (ديمو) اتعمل مخصوص لصيدلية دعاء.</b> الأصناف والأسعار والمواعيد والتفاصيل الطبية اللي فوق أمثلة للتوضيح بس، والموقع مش متجر شغال ولا بيسجل طلبات ولا بيبعت بيانات لأي مكان. الشكل ده هو اللي ممكن يبقى موقع الصيدلية الحقيقي باسمها وأصنافها وأسعارها.</p>
+    <p><b>ده نموذج تجريبي (ديمو) اتعمل مخصوص لصيدلية دعاء.</b> الأصناف والأسعار والعروض والمواعيد والتفاصيل الطبية أمثلة للتوضيح بس، والموقع مش متجر شغال ولا بيسجل طلبات ولا بيبعت بيانات لأي مكان. الشكل ده هو اللي ممكن يبقى موقع الصيدلية الحقيقي باسمها وأصنافها وأسعارها.</p>
   </div>
 
   <footer>
@@ -536,7 +488,7 @@
   </a>
   <a class="btn order-btn" href="#items">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
-    الأصناف
+    الأقسام
   </a>
 </div>
 
@@ -553,43 +505,33 @@
 (function () {
   'use strict';
 
-  /* ============ بيانات الأقسام ============ */
-  var CATS = {
-    pain:      { n: 'مسكنات وخافض حرارة', t: 'med', h: 12,  i: 'pill' },
-    anti:      { n: 'مضادات حيوية',        t: 'med', h: 196, i: 'capsule' },
-    cold:      { n: 'برد وكحة',            t: 'med', h: 186, i: 'wind' },
-    allergy:   { n: 'حساسية',              t: 'med', h: 148, i: 'wind' },
-    digest:    { n: 'الجهاز الهضمي',        t: 'med', h: 34,  i: 'capsule' },
-    chronic:   { n: 'ضغط وسكر',            t: 'med', h: 350, i: 'heart' },
-    skin:      { n: 'جلدية وكريمات',        t: 'med', h: 280, i: 'tube' },
-    eyes:      { n: 'عيون وأنف وأذن',       t: 'med', h: 210, i: 'eye' },
-    gauze:     { n: 'شاش وضمادات',         t: 'sup', h: 20,  i: 'bandage' },
-    antiseptic:{ n: 'مطهرات',              t: 'sup', h: 170, i: 'spray' },
-    inject:    { n: 'مستلزمات حقن',         t: 'sup', h: 222, i: 'syringe' },
-    device:    { n: 'أجهزة قياس',           t: 'sup', h: 256, i: 'device' },
-    mask:      { n: 'كمامات وقفازات',       t: 'sup', h: 196, i: 'mask' },
-    baby:      { n: 'مستلزمات أطفال',       t: 'sup', h: 330, i: 'baby' },
-    care:      { n: 'عناية شخصية',          t: 'sup', h: 300, i: 'bottle' },
-    vit:       { n: 'فيتامينات ومكملات',    t: 'sup', h: 46,  i: 'plus' },
-    home:      { n: 'مستلزمات منزلية',      t: 'sup', h: 160, i: 'home' }
+  /* ============ أقسام الموقع ============ */
+  var SECTIONS = {
+    paincold: { n: 'مسكنات وبرد',          t: 'med', h: 12,  i: 'pill' },
+    allergy:  { n: 'حساسية وعيون وأنف',    t: 'med', h: 148, i: 'eye' },
+    anti:     { n: 'مضادات حيوية',          t: 'med', h: 196, i: 'capsule' },
+    digest:   { n: 'الجهاز الهضمي',          t: 'med', h: 34,  i: 'capsule' },
+    chronic:  { n: 'ضغط وسكر',              t: 'med', h: 350, i: 'heart' },
+    skin:     { n: 'جلدية وكريمات',          t: 'med', h: 280, i: 'tube' },
+    hair:     { n: 'منتجات الشعر',          t: 'sup', h: 300, i: 'bottle' },
+    body:     { n: 'العناية بالجسم',         t: 'sup', h: 325, i: 'drop' },
+    vit:      { n: 'فيتامينات ومكملات',      t: 'sup', h: 46,  i: 'plus' },
+    medsup:   { n: 'مستلزمات طبية',          t: 'sup', h: 170, i: 'bandage' },
+    devices:  { n: 'أجهزة ومستلزمات أطفال',  t: 'sup', h: 256, i: 'device' }
   };
+  var SEC_ORDER = ['paincold', 'allergy', 'anti', 'digest', 'chronic', 'skin', 'hair', 'body', 'vit', 'medsup', 'devices'];
 
   var ICONS = {
     pill:     '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9 15l6-6"/>',
     capsule:  '<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M6 12h12"/>',
-    wind:     '<path d="M3 8h10a3 3 0 1 0-3-3"/><path d="M3 13h13a3 3 0 1 1-3 3"/><path d="M3 18h7"/>',
+    eye:      '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/>',
     heart:    '<path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1z"/>',
     tube:     '<path d="M9 3h6v4l-1 14H10L9 7z"/><path d="M9.5 10h5"/>',
-    eye:      '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/>',
-    bandage:  '<rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><circle cx="12" cy="12" r="1.1"/><circle cx="9.6" cy="12" r="1.1"/><circle cx="14.4" cy="12" r="1.1"/>',
-    spray:    '<path d="M9 8h5v13H9z"/><path d="M9 8V4.5h5V8"/><path d="M16.5 6h2M16.5 9h2M16.5 12h2"/>',
-    syringe:  '<path d="M14 3l7 7"/><path d="M17.5 6.5l-9 9L6 20l4.5-2.5 9-9"/><path d="M8 13.5l2.5 2.5"/>',
-    device:   '<rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M6.5 12h2.5l1.5-3 2 6 1.5-3h3.5"/>',
-    mask:     '<path d="M4 9c4-2 12-2 16 0v5c-4 3-12 3-16 0z"/><path d="M4 11L2.5 13M20 11l1.5 2"/>',
-    baby:     '<circle cx="12" cy="9" r="4"/><path d="M5 21c1.5-4 4-6 7-6s5.5 2 7 6"/>',
     bottle:   '<path d="M9 3h6v3l2 3v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9l2-3z"/><path d="M7 13h10"/>',
+    drop:     '<path d="M12 3c3 4 6 7 6 10.5A6 6 0 0 1 6 13.5C6 10 9 7 12 3z"/>',
     plus:     '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M7.5 12h9"/>',
-    home:     '<path d="M4 11l8-7 8 7v9H4z"/><path d="M9.5 20v-6h5v6"/>'
+    bandage:  '<rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><circle cx="12" cy="12" r="1.1"/><circle cx="9.6" cy="12" r="1.1"/><circle cx="14.4" cy="12" r="1.1"/>',
+    device:   '<rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M6.5 12h2.5l1.5-3 2 6 1.5-3h3.5"/>'
   };
 
   /* ============ الأصناف: 50 دوا + 50 مستلزمات ============ */
@@ -601,124 +543,117 @@
   }
 
   var BASE = [
-    /* ---------- أدوية: مسكنات ---------- */
-    M('m01', 'بنادول 500 مجم', 35, 'pain', 'مسكن وخافض حرارة من عيلة الباراسيتامول.', 'قرص عند الحاجة كل ٦ ساعات، بعد الأكل.', 'غثيان خفيف أو طفح جلدي في حالات قليلة.', 'لمن عنده حساسية من الباراسيتامول أو مشاكل كبد.', '٤ أقراص في اليوم.'),
-    M('m02', 'بانادول إكسترا', 45, 'pain', 'باراسيتامول مع كافيين، لتسكين الصداع.', 'قرص مع كوب ماء عند الصداع.', 'رعشة خفيفة أو صعوبة نوم لو أخدته بالليل.', 'لمن عنده حساسية من الكافيين أو ضربات قلب غير منتظمة.', '٤ أقراص في اليوم.'),
-    M('m03', 'كتافلام 50 مجم', 40, 'pain', 'مسكن ومضاد التهاب من مجموعة الديكلوفيناك.', 'قرص بعد الأكل عند الألم.', 'حرقان في المعدة أو دوخة.', 'لمن عنده قرحة معدة أو مشاكل في الكلى.', '٣ أقراص في اليوم.'),
-    M('m04', 'بروفين 400 مجم', 45, 'pain', 'مسكن من مجموعة الإيبوبروفين.', 'قرص بعد الأكل كل ٨ ساعات.', 'اضطراب بسيط في المعدة.', 'لمن عنده قرحة أو حساسية من الإيبوبروفين.', '٣ أقراص في اليوم.'),
-    M('m05', 'فولتارين 50 مجم', 55, 'pain', 'مسكن لآلام العظام والمفاصل.', 'قرص بعد الأكل عند اللزوم.', 'حرقان معدة أو صداع.', 'لمن عنده قرحة أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
-    M('m06', 'أسبرين بروتكت 100', 60, 'pain', 'مسكن بجرعة صغيرة، بيستخدم كمسيل للدم.', 'قرص يوميًا بعد الأكل حسب تعليمات الطبيب.', 'نزيف بسيط أو اضطراب في المعدة.', 'لمن عنده قرحة أو سيولة في الدم أو حساسية.', 'قرص واحد في اليوم.'),
-    M('m07', 'نوفالجين', 30, 'pain', 'مسكن ومضاد للتشنجات.', 'قرص عند المغص أو الصداع.', 'نعاس أو جفاف في الفم.', 'لمن عنده حساسية أو مشاكل في الكبد.', '٣ أقراص في اليوم.'),
-    M('m08', 'ريفو 400 مجم', 35, 'pain', 'مسكن من عيلة الإيبوبروفين.', 'قرص بعد الأكل عند الحاجة.', 'اضطراب في المعدة أو دوخة.', 'لمن عنده قرحة أو مشاكل في الكلى.', '٣ أقراص في اليوم.'),
-    /* ---------- أدوية: مضادات حيوية ---------- */
-    M('m09', 'أوجمنتين 1 جم', 120, 'anti', 'مضاد حيوي من عيلة البنسلين.', 'حسب وصف الطبيب، وبعد الأكل.', 'إسهال أو طفح جلدي.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
-    M('m10', 'هاي بيوتك 1 جم', 90, 'anti', 'مضاد حيوي واسع المدى.', 'حسب وصف الطبيب.', 'إسهال أو غثيان.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
-    M('m11', 'زيثروماكس 500', 95, 'anti', 'مضاد حيوي لعدوى الجهاز التنفسي.', 'حسب وصف الطبيب.', 'غثيان أو ألم في البطن.', 'لمن عنده حساسية من عيلة الماكروليد.', 'حسب وصف الطبيب.'),
-    M('m12', 'فلاجيل 500', 50, 'anti', 'مضاد حيوي لعدوى الجهاز الهضمي.', 'حسب وصف الطبيب، وبعد الأكل.', 'طعم معدني في الفم أو غثيان.', 'لمن عنده حساسية أو في أول ٣ شهور حمل.', 'حسب وصف الطبيب.'),
-    M('m13', 'كيورام 1 جم', 85, 'anti', 'مضاد حيوي من عيلة البنسلين.', 'حسب وصف الطبيب.', 'إسهال أو طفح جلدي.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
-    M('m14', 'سيبروكسين 500', 70, 'anti', 'مضاد حيوي لعدوى الجهاز البولي.', 'حسب وصف الطبيب.', 'دوخة أو حساسية للشمس.', 'لمن عنده حساسية أو مشاكل في وتر أخيل.', 'حسب وصف الطبيب.'),
-    M('m15', 'تافانيك 500', 65, 'anti', 'مضاد حيوي لعدوى الجهاز البولي.', 'حسب وصف الطبيب.', 'غثيان أو صداع.', 'لمن عنده حساسية من عيلة الكينولون.', 'حسب وصف الطبيب.'),
-    M('m16', 'فيبراميسين 100', 60, 'anti', 'مضاد حيوي من عيلة التتراسيكلين.', 'حسب وصف الطبيب، مع كوب ماء.', 'حرقان معدة أو حساسية للشمس.', 'للأطفال الصغيرين وللحوامل.', 'حسب وصف الطبيب.'),
-    /* ---------- أدوية: برد وكحة ---------- */
-    M('m17', 'كونجستال', 40, 'cold', 'دواء برد مركّب للرشح والصداع.', 'قرص عند الحاجة، من غير زيادة.', 'نعاس أو جفاف في الفم.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
-    M('m18', '123 أقراص', 35, 'cold', 'دواء برد للسعال والرشح.', 'قرص كل ٦ ساعات عند الحاجة.', 'نعاس خفيف.', 'لمن عنده ضغط عالي أو حساسية من مكوناته.', '٤ أقراص في اليوم.'),
-    M('m19', 'كولد فري', 30, 'cold', 'أقراص برد للرشح والزكام.', 'قرص عند الحاجة.', 'نعاس أو دوخة.', 'لمن عنده ضغط عالي.', '٣ أقراص في اليوم.'),
-    M('m20', 'بنادول كولد آند فلو', 55, 'cold', 'باراسيتامول مع مضاد احتقان للبرد.', 'قرص كل ٦ ساعات عند الحاجة.', 'صعوبة نوم أو رفع بسيط في الضغط.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٤ أقراص في اليوم.'),
-    M('m21', 'أوتريفين بخاخ أنف', 55, 'cold', 'بخاخ أنف لتخفيف الزحمة.', 'بخة في كل فتحة أنف مرتين في اليوم.', 'حرقان أو جفاف في الأنف.', 'للأطفال الصغيرين، ومن غير استخدام طويل بدون استشارة.', 'مرتين في اليوم.'),
-    M('m22', 'رينوستوب محلول ملح', 45, 'cold', 'بخاخ أنف بمحلول ملح لترطيب الأنف.', 'بخة في كل فتحة أنف عند الحاجة.', 'نادرًا حرقان بسيط.', 'مفيش مانع معروف، وبيستخدم بحذر للأطفال الصغيرين.', 'حسب الحاجة.'),
-    M('m23', 'برونشيكير شراب', 70, 'cold', 'شراب مهدئ للسعال.', 'ملعقة صغيرة ٣ مرات في اليوم.', 'نعاس خفيف.', 'للأطفال أقل من سنتين بدون استشارة.', '٣ جرعات في اليوم.'),
-    M('m24', 'توسكان شراب', 65, 'cold', 'شراب للسعال الجاف.', 'ملعقة صغيرة مرتين لـ ٣ مرات في اليوم.', 'غثيان بسيط.', 'لمن عنده حساسية من مكوناته.', '٣ جرعات في اليوم.'),
-    /* ---------- أدوية: حساسية ---------- */
-    M('m25', 'كلاريتين 10 مجم', 50, 'allergy', 'مضاد هيستامين للحساسية الموسمية.', 'قرص واحد في اليوم.', 'نعاس خفيف أو جفاف في الفم.', 'لمن عنده حساسية من اللوراتادين.', 'قرص واحد في اليوم.'),
-    M('m26', 'زيرتك 10 مجم', 45, 'allergy', 'مضاد هيستامين للرشح والهرش.', 'قرص واحد في اليوم بالليل.', 'نعاس.', 'لمن عنده مشاكل في الكلى.', 'قرص واحد في اليوم.'),
-    M('m27', 'تلفاست 180 مجم', 60, 'allergy', 'مضاد هيستامين طويل المفعول.', 'قرص واحد في اليوم.', 'صداع أو نعاس خفيف.', 'لمن عنده حساسية من الفيكسوفينادين.', 'قرص واحد في اليوم.'),
-    M('m28', 'أليرفين', 40, 'allergy', 'أقراص للحساسية والرشح.', 'قرص عند الحاجة.', 'نعاس أو دوخة.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
-    M('m29', 'كلاريتين شراب 60 مل', 55, 'allergy', 'شراب مضاد للحساسية للأطفال.', 'ملعقة صغيرة مرة في اليوم.', 'نعاس خفيف.', 'للأطفال أقل من سنتين بدون استشارة.', 'جرعة واحدة في اليوم.'),
-    /* ---------- أدوية: الجهاز الهضمي ---------- */
-    M('m30', 'انتودين', 30, 'digest', 'دواء للحموضة وحرقان المعدة.', 'قرص قبل الأكل مرتين في اليوم.', 'إسهال أو صداع خفيف.', 'لمن عنده حساسية من الفاموتيدين.', 'قرصين في اليوم.'),
-    M('m31', 'جاست ريج', 40, 'digest', 'دواء للقولون والمغص.', 'قرص قبل الأكل ٣ مرات في اليوم.', 'جفاف في الفم أو نعاس خفيف.', 'لمن عنده انسداد في الأمعاء.', '٣ أقراص في اليوم.'),
-    M('m32', 'موتيليوم', 45, 'digest', 'دواء للغثيان وتحسين حركة المعدة.', 'قرص قبل الأكل ٣ مرات في اليوم.', 'جفاف في الفم أو صداع.', 'لمن عنده مشاكل في الكبد أو انسداد معوي.', '٣ أقراص في اليوم.'),
-    M('m33', 'دوسباتالين', 50, 'digest', 'دواء لتقلصات القولون.', 'قرص قبل الأكل مرتين في اليوم.', 'جفاف في الفم أو دوخة.', 'لمن عنده حساسية أو انسداد معوي.', 'قرصين في اليوم.'),
-    M('m34', 'نيكسيوم 20 مجم', 110, 'digest', 'دواء لتقليل حمض المعدة.', 'قرص قبل الأكل مرة في اليوم.', 'صداع أو إسهال بسيط.', 'لمن عنده حساسية من الإيزوميبرازول.', 'قرص واحد في اليوم.'),
-    M('m35', 'كونترولوك 20 مجم', 95, 'digest', 'دواء لتقليل حمض المعدة.', 'قرص قبل الفطار مرة في اليوم.', 'غثيان أو صداع.', 'لمن عنده حساسية من الأوميبرازول.', 'قرص واحد في اليوم.'),
-    M('m36', 'ليبانتو 40 مجم', 85, 'digest', 'دواء لقرحة المعدة والحموضة.', 'قرص قبل الأكل مرة في اليوم.', 'إسهال أو دوخة.', 'لمن عنده حساسية من البانتوبرازول.', 'قرص واحد في اليوم.'),
-    M('m37', 'ديو فوم', 35, 'digest', 'دواء للانتفاخ والغازات.', 'قرص أو كبسولة بعد الأكل.', 'نادرًا حساسية بسيطة.', 'لمن عنده حساسية من مكوناته.', '٣ جرعات في اليوم.'),
-    /* ---------- أدوية: ضغط وسكر ---------- */
-    M('m38', 'كونكور 5 مجم', 75, 'chronic', 'دواء لتنظيم ضغط الدم ونبضات القلب.', 'حسب وصف الطبيب، مرة في اليوم.', 'دوخة أو تعب خفيف.', 'لمن عنده حساسية أو مشاكل قلب معينة بدون استشارة.', 'حسب وصف الطبيب.'),
-    M('m39', 'كابوتن 25 مجم', 60, 'chronic', 'دواء لضغط الدم من عيلة مثبطات الإنزيم المحول.', 'حسب وصف الطبيب.', 'كحة جافة أو دوخة.', 'للحوامل ولمن عنده مشاكل في الكلى.', 'حسب وصف الطبيب.'),
-    M('m40', 'أملور 5 مجم', 55, 'chronic', 'دواء لضغط الدم.', 'حسب وصف الطبيب، مرة في اليوم.', 'تورم بسيط في الكعب.', 'لمن عنده حساسية من الأملوديبين.', 'حسب وصف الطبيب.'),
-    M('m41', 'جلوكوفاج 500 مجم', 65, 'chronic', 'دواء لتنظيم السكر في الدم.', 'حسب وصف الطبيب، مع الأكل.', 'اضطراب في المعدة أو إسهال بسيط.', 'لمن عنده مشاكل في الكلى أو الكبد.', 'حسب وصف الطبيب.'),
-    M('m42', 'دياميكرون 30 مجم', 85, 'chronic', 'دواء لسكر الدم.', 'حسب وصف الطبيب.', 'دوخة أو نقص سكر بسيط.', 'لمن عنده حساسية أو مشاكل في الكبد.', 'حسب وصف الطبيب.'),
-    M('m43', 'جانوفيا 100 مجم', 130, 'chronic', 'دواء لسكر الدم من عيلة السيتاجليبتين.', 'حسب وصف الطبيب، مرة في اليوم.', 'صداع أو اضطراب في المعدة.', 'لمن عنده حساسية أو مشاكل في الكلى.', 'حسب وصف الطبيب.'),
-    /* ---------- أدوية: جلدية ---------- */
-    M('m44', 'فيوسيدين كريم', 55, 'skin', 'كريم مضاد للبكتيريا للجلد.', 'دهان رقيق على المكان المصاب مرتين في اليوم.', 'حساسية بسيطة أو حرقان.', 'لمن عنده حساسية من مكوناته.', 'مرتين في اليوم.'),
-    M('m45', 'ديرموفيت كريم', 45, 'skin', 'كريم للالتهاب والهرش الجلدي.', 'دهان رقيق مرة أو مرتين في اليوم.', 'ترقق الجلد مع الاستخدام الطويل.', 'على الوجه للأطفال أو على الجروح المفتوحة.', 'مرتين في اليوم.'),
-    M('m46', 'لاميزيل كريم', 65, 'skin', 'كريم مضاد للفطريات.', 'دهان على المكان المصاب مرة في اليوم.', 'حرقان بسيط.', 'لمن عنده حساسية من التيربينافين.', 'مرة في اليوم.'),
-    M('m47', 'فينستيل كريم', 35, 'skin', 'كريم للحساسية والهرش.', 'دهان رقيق مرتين في اليوم.', 'حرقان بسيط في الجلد.', 'على الجروح المفتوحة.', 'مرتين في اليوم.'),
-    M('m48', 'كالامين لوشن', 40, 'skin', 'لوشن مهدئ للهرش ولسعات الحشرات.', 'دهان على المكان عند الحاجة.', 'جفاف بسيط في الجلد.', 'على الجروح المفتوحة.', '٣ مرات في اليوم.'),
-    /* ---------- أدوية: عيون وأنف وأذن ---------- */
-    M('m49', 'توبكس قطرة عين', 45, 'eyes', 'قطرة للعين لالتهاب الملتحمة البسيط.', 'قطرة في العين مرتين لـ ٣ مرات في اليوم.', 'حرقان بسيط عند التقطير.', 'لمن عنده حساسية من مكوناتها.', '٣ مرات في اليوم.'),
-    M('m50', 'أوتوسبورين قطرة أذن', 50, 'eyes', 'قطرة أذن مضاد للالتهاب.', 'حسب وصف الطبيب.', 'حرقان بسيط في الأذن.', 'لو فيه ثقب في طبلة الأذن.', 'حسب وصف الطبيب.'),
-
-    /* ---------- مستلزمات: شاش وضمادات ---------- */
-    S('s01', 'شاش طبي 10×10', 15, 'gauze', 'شاش معقم للتنظيف والتغطية.', 'علبة ١٠ قطع مقاس ١٠×١٠ سم', 'تفتح الكيس، تحط الشاش على الجرح وتلزقه بلاصق طبي.'),
-    S('s02', 'قطن طبي 100 جم', 12, 'gauze', 'قطن معقم للتنظيف والتطهير.', 'كيس ١٠٠ جرام', 'تحط شوية قطن مع المطهر وتنضف المكان المصاب.'),
-    S('s03', 'شريط لاصق طبي', 20, 'gauze', 'لاصق لتثبيت الشاش والضمادات.', 'لفة ٢.٥ سم × ٥ متر', 'تقص طول مناسب وتلزقه فوق الشاش.'),
-    S('s04', 'بلاستر جروح', 18, 'gauze', 'بلاستر لتغطية الجروح الصغيرة.', 'علبة ٢٠ قطعة مقاسات مختلفة', 'تنضف الجرح وتنشفه وتحط البلاستر.'),
-    S('s05', 'رباط ضاغط مطاطي', 25, 'gauze', 'رباط مرن لتثبيت الضمادات.', 'لفة ١٠ سم × ٤ متر', 'تلفه حول المكان بضغط متوسط، مش ضيق.'),
-    S('s06', 'ضمادة سريعة للجروح', 22, 'gauze', 'ضمادة جاهزة للجروح الصغيرة.', 'علبة ١٠ قطع', 'تحطها على الجرح مباشرة وتضغط عليها شوية.'),
-    /* ---------- مستلزمات: مطهرات ---------- */
-    S('s07', 'بيتادين محلول', 35, 'antiseptic', 'مطهر للجروح والخدوش.', 'زجاجة ١٢٠ مل', 'تحط شوية على قطنة وتنضف الجرح مرة أو مرتين.'),
-    S('s08', 'كحول إيثيلي 70%', 25, 'antiseptic', 'مطهر للأسطح والجروح السطحية.', 'زجاجة ١ لتر', 'تحط على قطنة أو بخاخ وتنضف المكان.'),
-    S('s09', 'ديتول محلول', 45, 'antiseptic', 'مطهر للاستخدام المنزلي.', 'زجاجة ٥٠٠ مل', 'يتخفف بالماء حسب المكتوب على الزجاجة.'),
-    S('s10', 'أوكتينسيد محلول', 30, 'antiseptic', 'مطهر للجروح والفم.', 'زجاجة ١٠٠ مل', 'تحط على قطنة وتنضف الجرح.'),
-    S('s11', 'سافلون كريم مطهر', 40, 'antiseptic', 'كريم مطهر للجلد.', 'أنبوبة ٣٠ جرام', 'دهان رقيق على المكان المصاب مرة أو مرتين في اليوم.'),
-    S('s12', 'ماء أكسجين 3%', 18, 'antiseptic', 'مطهر للجروح السطحية.', 'زجاجة ١٠٠ مل', 'تحط شوية على قطنة وتنضف الجرح.'),
-    /* ---------- مستلزمات: حقن ---------- */
-    S('s13', 'سرنجة 5 سم', 3, 'inject', 'سرنجة معقمة للاستخدام مرة واحدة.', 'مقاس ٥ سم — قطعة', 'تستخدم مرة واحدة بس وتترمي في صندوق الأدوات الحادة.'),
-    S('s14', 'سرنجة أنسولين', 4, 'inject', 'سرنجة معقمة بمقاس الأنسولين.', 'مقاس ١ سم — قطعة', 'تستخدم مرة واحدة مع كل جرعة.'),
-    S('s15', 'إبرة حقن معقمة', 2, 'inject', 'إبرة معقمة للاستخدام مرة واحدة.', 'مقاس ٢٣ — قطعة', 'تتركب على السرنجة وتترمي بعد الاستخدام.'),
-    S('s16', 'محلول ملح 0.9%', 20, 'inject', 'محلول ملح معقم للاستخدام الطبي.', 'زجاجة ٥٠٠ مل', 'يستخدم حسب تعليمات الطبيب أو الممرض.'),
-    /* ---------- مستلزمات: أجهزة ---------- */
-    S('s17', 'جهاز ضغط رقمي', 850, 'device', 'جهاز لقياس الضغط في البيت.', 'جهاز واحد بكف وشاحن', 'تلبس الكف على الذراع، تضغط الزر، وتستنى النتيجة.'),
-    S('s18', 'جهاز قياس سكر', 550, 'device', 'جهاز لقياس السكر في الدم في البيت.', 'جهاز مع ١٠ شرائط و٥ إبر', 'تحط شريط جديد، تاخد نقطة دم صغيرة، والجهاز يقرأ.'),
-    S('s19', 'ترمومتر رقمي', 120, 'device', 'ميزان حرارة رقمي.', 'قطعة واحدة', 'تحطه تحت اللسان أو تحت الإبط وتستنى الصفارة.'),
-    S('s20', 'جهاز استنشاق (نيبولايزر)', 1200, 'device', 'جهاز جلسات استنشاق للاستخدام في البيت.', 'جهاز مع ماسك وخرطوم', 'تحط الدوا في الخزان حسب وصف الطبيب وتعمل الجلسة.'),
-    S('s21', 'مقياس أكسجين', 400, 'device', 'جهاز صغير لقياس نسبة الأكسجين في الدم.', 'قطعة واحدة', 'تحط إصبعك في الجهاز وتستنى ثواني للقراءة.'),
-    /* ---------- مستلزمات: كمامات وقفازات ---------- */
-    S('s22', 'كمامة طبية 3 طبقات', 35, 'mask', 'كمامة ورقية للاستخدام اليومي.', 'علبة ٥٠ كمامة', 'تتلبس على الأنف والفم وتترمي بعد الاستخدام.'),
-    S('s23', 'كمامة قماش', 25, 'mask', 'كمامة قماش قابلة للغسل.', 'قطعة واحدة', 'تتغسل وتتغير كل يوم.'),
-    S('s24', 'قفازات لاتكس', 45, 'mask', 'قفازات للاستخدام مرة واحدة.', 'علبة ١٠٠ قفاز', 'تلبس قبل التنظيف أو التعامل مع الجروح وتترمي بعدها.'),
-    S('s25', 'جوانتي منزلي كبير', 20, 'mask', 'جوانتي سميك لتنظيف البيت.', 'زوج واحد', 'تلبسه وقت التنظيف وتغسله بعد كل استخدام.'),
-    /* ---------- مستلزمات: أطفال ---------- */
-    S('s26', 'حفاضات مقاس 3', 230, 'baby', 'حفاضات أطفال مقاس ٣.', 'كيس ٤٠ حفاضة', 'تتغير مع كل تبليل للحفاظ على جفاف الجلد.'),
-    S('s27', 'مناديل مبللة للأطفال', 45, 'baby', 'مناديل مبللة لتنظيف جلد الطفل.', 'علبة ٨٠ منديل', 'تستخدم للتنظيف السريع ثم تترمي.'),
-    S('s28', 'لبن أطفال 400 جم', 210, 'baby', 'لبن أطفال جاهز للتحضير.', 'علبة ٤٠٠ جرام', 'يتحضر بالماء المغلي المبرد حسب المكتوب على العلبة.'),
-    S('s29', 'ببرونة 250 مل', 150, 'baby', 'ببرونة للأطفال.', 'سعة ٢٥٠ مل', 'تتغسل وتتعقم قبل كل استخدام.'),
-    S('s30', 'حلمة ببرونة سيليكون', 60, 'baby', 'حلمة سيليكون لببرونة الأطفال.', 'قطعتين مقاس متوسط', 'تتعقم قبل الاستخدام وتتغير لو اتقطعت.'),
-    /* ---------- مستلزمات: عناية ---------- */
-    S('s31', 'كريم مرطب', 80, 'care', 'كريم لترطيب البشرة الجافة.', 'أنبوبة ١٠٠ جرام', 'دهان على البشرة بعد الغسل مرة أو مرتين في اليوم.'),
-    S('s32', 'واقي شمس SPF 50', 180, 'care', 'كريم حماية من الشمس.', 'أنبوبة ٥٠ مل', 'يتحط على البشرة قبل الخروج للشمس بربع ساعة.'),
-    S('s33', 'غسول وجه', 95, 'care', 'غسول لتنظيف الوجه اليومي.', 'زجاجة ٢٠٠ مل', 'تحط شوية على اليد وتغسل الوجه وتشطف بالماء.'),
-    S('s34', 'شامبو ضد القشرة', 110, 'care', 'شامبو للشعر الدهني والقشرة.', 'زجاجة ٤٠٠ مل', 'يستخدم مرتين أو ٣ في الأسبوع على الشعر المبلول.'),
-    S('s35', 'معجون أسنان', 45, 'care', 'معجون أسنان بالفلورايد.', 'أنبوبة ١٠٠ مل', 'مرتين في اليوم لمدة دقيقتين.'),
-    S('s36', 'مزيل عرق', 55, 'care', 'مزيل عرق يومي.', 'بخاخ ١٥٠ مل', 'يترش على المنطقة النضيفة مرة في اليوم.'),
-    S('s37', 'كريم لليدين', 60, 'care', 'كريم لترطيب اليدين.', 'أنبوبة ٧٥ مل', 'دهان بعد كل غسل لليدين.'),
-    S('s38', 'زيت شعر', 70, 'care', 'زيت لترطيب الشعر.', 'زجاجة ١٠٠ مل', 'شوية على الشعر مع تدليك خفيف ثم غسل.'),
-    S('s39', 'صابون طبي', 25, 'care', 'صابون لطيف للبشرة الحساسة.', 'قطعة ١٢٠ جرام', 'يستخدم للاستحمام اليومي.'),
-    S('s40', 'لوشن جسم', 90, 'care', 'لوشن مرطب للجسم.', 'زجاجة ٢٥٠ مل', 'دهان على الجسم بعد الاستحمام.'),
-    /* ---------- مستلزمات: فيتامينات ---------- */
-    S('s41', 'فيتامين سي فوار', 60, 'vit', 'فوار فيتامين سي للمناعة.', 'أنبوبة ٢٠ قرص فوار', 'قرص في كوب ماء يوميًا.'),
-    S('s42', 'فيتامين د 5000', 90, 'vit', 'كبسولات فيتامين د.', 'علبة ٣٠ كبسولة', 'كبسولة يوميًا بعد الأكل.'),
-    S('s43', 'أوميجا 3', 150, 'vit', 'كبسولات زيت السمك.', 'علبة ٦٠ كبسولة', 'كبسولة أو كبسولتين يوميًا مع الأكل.'),
-    S('s44', 'حديد + فوليك', 70, 'vit', 'أقراص حديد مع فوليك أسيد.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الأكل.'),
-    S('s45', 'زنك 50 مجم', 65, 'vit', 'أقراص زنك للمناعة.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الأكل.'),
-    S('s46', 'كالسيوم + فيتامين د', 85, 'vit', 'أقراص كالسيوم للعظام.', 'علبة ٣٠ قرص', 'قرص يوميًا مع الأكل.'),
-    S('s47', 'سنتروم', 220, 'vit', 'فيتامينات متعددة للكبار.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الفطار.'),
-    S('s48', 'بيبي فيت نقط', 55, 'vit', 'نقط فيتامين للأطفال.', 'زجاجة ٣٠ مل مع قطارة', 'نقط حسب المكتوب على العلبة أو تعليمات الطبيب.'),
-    /* ---------- مستلزمات: منزلية ---------- */
-    S('s49', 'كمادة باردة فورية', 20, 'home', 'كمادة باردة للاستخدام مرة واحدة.', 'كيس واحد', 'تضغط على الكيس فيبرد، وبعدها تحطه على المكان.'),
-    S('s50', 'مقص طبي', 30, 'home', 'مقص صغير للاستخدام الطبي.', 'قطعة واحدة ١٤ سم', 'يتعقم قبل الاستخدام ويستخدم لقص الشاش واللاصق.')
+    /* ---- مسكنات وبرد (16) ---- */
+    M('m01', 'بنادول 500 مجم', 35, 'paincold', 'مسكن وخافض حرارة من عيلة الباراسيتامول.', 'قرص عند الحاجة كل ٦ ساعات، بعد الأكل.', 'غثيان خفيف أو طفح جلدي في حالات قليلة.', 'لمن عنده حساسية من الباراسيتامول أو مشاكل كبد.', '٤ أقراص في اليوم.'),
+    M('m02', 'بانادول إكسترا', 45, 'paincold', 'باراسيتامول مع كافيين، لتسكين الصداع.', 'قرص مع كوب ماء عند الصداع.', 'رعشة خفيفة أو صعوبة نوم لو أخدته بالليل.', 'لمن عنده حساسية من الكافيين أو ضربات قلب غير منتظمة.', '٤ أقراص في اليوم.'),
+    M('m03', 'كتافلام 50 مجم', 40, 'paincold', 'مسكن ومضاد التهاب من مجموعة الديكلوفيناك.', 'قرص بعد الأكل عند الألم.', 'حرقان في المعدة أو دوخة.', 'لمن عنده قرحة معدة أو مشاكل في الكلى.', '٣ أقراص في اليوم.'),
+    M('m04', 'بروفين 400 مجم', 45, 'paincold', 'مسكن من مجموعة الإيبوبروفين.', 'قرص بعد الأكل كل ٨ ساعات.', 'اضطراب بسيط في المعدة.', 'لمن عنده قرحة أو حساسية من الإيبوبروفين.', '٣ أقراص في اليوم.'),
+    M('m05', 'فولتارين 50 مجم', 55, 'paincold', 'مسكن لآلام العظام والمفاصل.', 'قرص بعد الأكل عند اللزوم.', 'حرقان معدة أو صداع.', 'لمن عنده قرحة أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
+    M('m06', 'أسبرين بروتكت 100', 60, 'paincold', 'مسكن بجرعة صغيرة، بيستخدم كمسيل للدم.', 'قرص يوميًا بعد الأكل حسب تعليمات الطبيب.', 'نزيف بسيط أو اضطراب في المعدة.', 'لمن عنده قرحة أو سيولة في الدم أو حساسية.', 'قرص واحد في اليوم.'),
+    M('m07', 'نوفالجين', 30, 'paincold', 'مسكن ومضاد للتشنجات.', 'قرص عند المغص أو الصداع.', 'نعاس أو جفاف في الفم.', 'لمن عنده حساسية أو مشاكل في الكبد.', '٣ أقراص في اليوم.'),
+    M('m08', 'ريفو 400 مجم', 35, 'paincold', 'مسكن من عيلة الإيبوبروفين.', 'قرص بعد الأكل عند الحاجة.', 'اضطراب في المعدة أو دوخة.', 'لمن عنده قرحة أو مشاكل في الكلى.', '٣ أقراص في اليوم.'),
+    M('m09', 'كونجستال', 40, 'paincold', 'دواء برد مركّب للرشح والصداع.', 'قرص عند الحاجة، من غير زيادة.', 'نعاس أو جفاف في الفم.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
+    M('m10', '123 أقراص', 35, 'paincold', 'دواء برد للسعال والرشح.', 'قرص كل ٦ ساعات عند الحاجة.', 'نعاس خفيف.', 'لمن عنده ضغط عالي أو حساسية من مكوناته.', '٤ أقراص في اليوم.'),
+    M('m11', 'كولد فري', 30, 'paincold', 'أقراص برد للرشح والزكام.', 'قرص عند الحاجة.', 'نعاس أو دوخة.', 'لمن عنده ضغط عالي.', '٣ أقراص في اليوم.'),
+    M('m12', 'بنادول كولد آند فلو', 55, 'paincold', 'باراسيتامول مع مضاد احتقان للبرد.', 'قرص كل ٦ ساعات عند الحاجة.', 'صعوبة نوم أو رفع بسيط في الضغط.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٤ أقراص في اليوم.'),
+    M('m13', 'أوتريفين بخاخ أنف', 55, 'paincold', 'بخاخ أنف لتخفيف الزحمة.', 'بخة في كل فتحة أنف مرتين في اليوم.', 'حرقان أو جفاف في الأنف.', 'للأطفال الصغيرين، ومن غير استخدام طويل بدون استشارة.', 'مرتين في اليوم.'),
+    M('m14', 'رينوستوب محلول ملح', 45, 'paincold', 'بخاخ أنف بمحلول ملح لترطيب الأنف.', 'بخة في كل فتحة أنف عند الحاجة.', 'نادرًا حرقان بسيط.', 'مفيش مانع معروف، وبيستخدم بحذر للأطفال الصغيرين.', 'حسب الحاجة.'),
+    M('m15', 'برونشيكير شراب', 70, 'paincold', 'شراب مهدئ للسعال.', 'ملعقة صغيرة ٣ مرات في اليوم.', 'نعاس خفيف.', 'للأطفال أقل من سنتين بدون استشارة.', '٣ جرعات في اليوم.'),
+    M('m16', 'توسكان شراب', 65, 'paincold', 'شراب للسعال الجاف.', 'ملعقة صغيرة مرتين لـ ٣ مرات في اليوم.', 'غثيان بسيط.', 'لمن عنده حساسية من مكوناته.', '٣ جرعات في اليوم.'),
+    /* ---- حساسية وعيون وأنف (7) ---- */
+    M('m17', 'كلاريتين 10 مجم', 50, 'allergy', 'مضاد هيستامين للحساسية الموسمية.', 'قرص واحد في اليوم.', 'نعاس خفيف أو جفاف في الفم.', 'لمن عنده حساسية من اللوراتادين.', 'قرص واحد في اليوم.'),
+    M('m18', 'زيرتك 10 مجم', 45, 'allergy', 'مضاد هيستامين للرشح والهرش.', 'قرص واحد في اليوم بالليل.', 'نعاس.', 'لمن عنده مشاكل في الكلى.', 'قرص واحد في اليوم.'),
+    M('m19', 'تلفاست 180 مجم', 60, 'allergy', 'مضاد هيستامين طويل المفعول.', 'قرص واحد في اليوم.', 'صداع أو نعاس خفيف.', 'لمن عنده حساسية من الفيكسوفينادين.', 'قرص واحد في اليوم.'),
+    M('m20', 'أليرفين', 40, 'allergy', 'أقراص للحساسية والرشح.', 'قرص عند الحاجة.', 'نعاس أو دوخة.', 'لمن عنده ضغط عالي أو مشاكل في القلب.', '٣ أقراص في اليوم.'),
+    M('m21', 'كلاريتين شراب 60 مل', 55, 'allergy', 'شراب مضاد للحساسية للأطفال.', 'ملعقة صغيرة مرة في اليوم.', 'نعاس خفيف.', 'للأطفال أقل من سنتين بدون استشارة.', 'جرعة واحدة في اليوم.'),
+    M('m22', 'توبكس قطرة عين', 45, 'allergy', 'قطرة للعين لالتهاب الملتحمة البسيط.', 'قطرة في العين مرتين لـ ٣ مرات في اليوم.', 'حرقان بسيط عند التقطير.', 'لمن عنده حساسية من مكوناتها.', '٣ مرات في اليوم.'),
+    M('m23', 'أوتوسبورين قطرة أذن', 50, 'allergy', 'قطرة أذن مضاد للالتهاب.', 'حسب وصف الطبيب.', 'حرقان بسيط في الأذن.', 'لو فيه ثقب في طبلة الأذن.', 'حسب وصف الطبيب.'),
+    /* ---- مضادات حيوية (8) ---- */
+    M('m24', 'أوجمنتين 1 جم', 120, 'anti', 'مضاد حيوي من عيلة البنسلين.', 'حسب وصف الطبيب، وبعد الأكل.', 'إسهال أو طفح جلدي.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
+    M('m25', 'هاي بيوتك 1 جم', 90, 'anti', 'مضاد حيوي واسع المدى.', 'حسب وصف الطبيب.', 'إسهال أو غثيان.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
+    M('m26', 'زيثروماكس 500', 95, 'anti', 'مضاد حيوي لعدوى الجهاز التنفسي.', 'حسب وصف الطبيب.', 'غثيان أو ألم في البطن.', 'لمن عنده حساسية من عيلة الماكروليد.', 'حسب وصف الطبيب.'),
+    M('m27', 'فلاجيل 500', 50, 'anti', 'مضاد حيوي لعدوى الجهاز الهضمي.', 'حسب وصف الطبيب، وبعد الأكل.', 'طعم معدني في الفم أو غثيان.', 'لمن عنده حساسية أو في أول ٣ شهور حمل.', 'حسب وصف الطبيب.'),
+    M('m28', 'كيورام 1 جم', 85, 'anti', 'مضاد حيوي من عيلة البنسلين.', 'حسب وصف الطبيب.', 'إسهال أو طفح جلدي.', 'لمن عنده حساسية من البنسلين.', 'حسب وصف الطبيب.'),
+    M('m29', 'سيبروكسين 500', 70, 'anti', 'مضاد حيوي لعدوى الجهاز البولي.', 'حسب وصف الطبيب.', 'دوخة أو حساسية للشمس.', 'لمن عنده حساسية أو مشاكل في وتر أخيل.', 'حسب وصف الطبيب.'),
+    M('m30', 'تافانيك 500', 65, 'anti', 'مضاد حيوي لعدوى الجهاز البولي.', 'حسب وصف الطبيب.', 'غثيان أو صداع.', 'لمن عنده حساسية من عيلة الكينولون.', 'حسب وصف الطبيب.'),
+    M('m31', 'فيبراميسين 100', 60, 'anti', 'مضاد حيوي من عيلة التتراسيكلين.', 'حسب وصف الطبيب، مع كوب ماء.', 'حرقان معدة أو حساسية للشمس.', 'للأطفال الصغيرين وللحوامل.', 'حسب وصف الطبيب.'),
+    /* ---- الجهاز الهضمي (8) ---- */
+    M('m32', 'انتودين', 30, 'digest', 'دواء للحموضة وحرقان المعدة.', 'قرص قبل الأكل مرتين في اليوم.', 'إسهال أو صداع خفيف.', 'لمن عنده حساسية من الفاموتيدين.', 'قرصين في اليوم.'),
+    M('m33', 'جاست ريج', 40, 'digest', 'دواء للقولون والمغص.', 'قرص قبل الأكل ٣ مرات في اليوم.', 'جفاف في الفم أو نعاس خفيف.', 'لمن عنده انسداد في الأمعاء.', '٣ أقراص في اليوم.'),
+    M('m34', 'موتيليوم', 45, 'digest', 'دواء للغثيان وتحسين حركة المعدة.', 'قرص قبل الأكل ٣ مرات في اليوم.', 'جفاف في الفم أو صداع.', 'لمن عنده مشاكل في الكبد أو انسداد معوي.', '٣ أقراص في اليوم.'),
+    M('m35', 'دوسباتالين', 50, 'digest', 'دواء لتقلصات القولون.', 'قرص قبل الأكل مرتين في اليوم.', 'جفاف في الفم أو دوخة.', 'لمن عنده حساسية أو انسداد معوي.', 'قرصين في اليوم.'),
+    M('m36', 'نيكسيوم 20 مجم', 110, 'digest', 'دواء لتقليل حمض المعدة.', 'قرص قبل الأكل مرة في اليوم.', 'صداع أو إسهال بسيط.', 'لمن عنده حساسية من الإيزوميبرازول.', 'قرص واحد في اليوم.'),
+    M('m37', 'كونترولوك 20 مجم', 95, 'digest', 'دواء لتقليل حمض المعدة.', 'قرص قبل الفطار مرة في اليوم.', 'غثيان أو صداع.', 'لمن عنده حساسية من الأوميبرازول.', 'قرص واحد في اليوم.'),
+    M('m38', 'ليبانتو 40 مجم', 85, 'digest', 'دواء لقرحة المعدة والحموضة.', 'قرص قبل الأكل مرة في اليوم.', 'إسهال أو دوخة.', 'لمن عنده حساسية من البانتوبرازول.', 'قرص واحد في اليوم.'),
+    M('m39', 'ديو فوم', 35, 'digest', 'دواء للانتفاخ والغازات.', 'قرص أو كبسولة بعد الأكل.', 'نادرًا حساسية بسيطة.', 'لمن عنده حساسية من مكوناته.', '٣ جرعات في اليوم.'),
+    /* ---- ضغط وسكر (6) ---- */
+    M('m40', 'كونكور 5 مجم', 75, 'chronic', 'دواء لتنظيم ضغط الدم ونبضات القلب.', 'حسب وصف الطبيب، مرة في اليوم.', 'دوخة أو تعب خفيف.', 'لمن عنده حساسية أو مشاكل قلب معينة بدون استشارة.', 'حسب وصف الطبيب.'),
+    M('m41', 'كابوتن 25 مجم', 60, 'chronic', 'دواء لضغط الدم من عيلة مثبطات الإنزيم المحول.', 'حسب وصف الطبيب.', 'كحة جافة أو دوخة.', 'للحوامل ولمن عنده مشاكل في الكلى.', 'حسب وصف الطبيب.'),
+    M('m42', 'أملور 5 مجم', 55, 'chronic', 'دواء لضغط الدم.', 'حسب وصف الطبيب، مرة في اليوم.', 'تورم بسيط في الكعب.', 'لمن عنده حساسية من الأملوديبين.', 'حسب وصف الطبيب.'),
+    M('m43', 'جلوكوفاج 500 مجم', 65, 'chronic', 'دواء لتنظيم السكر في الدم.', 'حسب وصف الطبيب، مع الأكل.', 'اضطراب في المعدة أو إسهال بسيط.', 'لمن عنده مشاكل في الكلى أو الكبد.', 'حسب وصف الطبيب.'),
+    M('m44', 'دياميكرون 30 مجم', 85, 'chronic', 'دواء لسكر الدم.', 'حسب وصف الطبيب.', 'دوخة أو نقص سكر بسيط.', 'لمن عنده حساسية أو مشاكل في الكبد.', 'حسب وصف الطبيب.'),
+    M('m45', 'جانوفيا 100 مجم', 130, 'chronic', 'دواء لسكر الدم من عيلة السيتاجليبتين.', 'حسب وصف الطبيب، مرة في اليوم.', 'صداع أو اضطراب في المعدة.', 'لمن عنده حساسية أو مشاكل في الكلى.', 'حسب وصف الطبيب.'),
+    /* ---- جلدية وكريمات (5) ---- */
+    M('m46', 'فيوسيدين كريم', 55, 'skin', 'كريم مضاد للبكتيريا للجلد.', 'دهان رقيق على المكان المصاب مرتين في اليوم.', 'حساسية بسيطة أو حرقان.', 'لمن عنده حساسية من مكوناته.', 'مرتين في اليوم.'),
+    M('m47', 'ديرموفيت كريم', 45, 'skin', 'كريم للالتهاب والهرش الجلدي.', 'دهان رقيق مرة أو مرتين في اليوم.', 'ترقق الجلد مع الاستخدام الطويل.', 'على الوجه للأطفال أو على الجروح المفتوحة.', 'مرتين في اليوم.'),
+    M('m48', 'لاميزيل كريم', 65, 'skin', 'كريم مضاد للفطريات.', 'دهان على المكان المصاب مرة في اليوم.', 'حرقان بسيط.', 'لمن عنده حساسية من التيربينافين.', 'مرة في اليوم.'),
+    M('m49', 'فينستيل كريم', 35, 'skin', 'كريم للحساسية والهرش.', 'دهان رقيق مرتين في اليوم.', 'حرقان بسيط في الجلد.', 'على الجروح المفتوحة.', 'مرتين في اليوم.'),
+    M('m50', 'كالامين لوشن', 40, 'skin', 'لوشن مهدئ للهرش ولسعات الحشرات.', 'دهان على المكان عند الحاجة.', 'جفاف بسيط في الجلد.', 'على الجروح المفتوحة.', '٣ مرات في اليوم.'),
+    /* ---- منتجات الشعر (7) ---- */
+    S('s01', 'شامبو ضد القشرة', 110, 'hair', 'شامبو للشعر الدهني والقشرة.', 'زجاجة ٤٠٠ مل', 'يستخدم مرتين أو ٣ في الأسبوع على الشعر المبلول.'),
+    S('s02', 'شامبو أطفال', 85, 'hair', 'شامبو لطيف لشعر الأطفال.', 'زجاجة ٢٥٠ مل', 'شوية على الشعر المبلول وتدليك خفيف ثم شطف.'),
+    S('s03', 'بلسم شعر', 95, 'hair', 'بلسم لترطيب الشعر وتسهيل التسريح.', 'زجاجة ٣٠٠ مل', 'بعد الشامبو، على أطراف الشعر، وبعدها شطف.'),
+    S('s04', 'زيت شعر', 70, 'hair', 'زيت لترطيب الشعر.', 'زجاجة ١٠٠ مل', 'شوية على الشعر مع تدليك خفيف ثم غسل.'),
+    S('s05', 'تونيك للشعر', 140, 'hair', 'تونيك للعناية بفروة الرأس.', 'زجاجة ١٠٠ مل', 'يرش على الفروة مرة في اليوم مع تدليك خفيف.'),
+    S('s06', 'كريم تصفيف', 75, 'hair', 'كريم لتصفيف الشعر.', 'أنبوبة ١٠٠ مل', 'شوية على اليد وتوزيع على الشعر الجاف أو المبلول.'),
+    S('s07', 'ماسك شعر بالبروتين', 120, 'hair', 'ماسك لترطيب وتغذية الشعر.', 'علبة ٣٠٠ مل', 'بعد الشامبو، ٥ دقايق وبعدها شطف بالماء.'),
+    /* ---- العناية بالجسم (8) ---- */
+    S('s08', 'كريم مرطب', 80, 'body', 'كريم لترطيب البشرة الجافة.', 'أنبوبة ١٠٠ جرام', 'دهان على البشرة بعد الغسل مرة أو مرتين في اليوم.'),
+    S('s09', 'واقي شمس SPF 50', 180, 'body', 'كريم حماية من الشمس.', 'أنبوبة ٥٠ مل', 'يتحط على البشرة قبل الخروج للشمس بربع ساعة.'),
+    S('s10', 'غسول وجه', 95, 'body', 'غسول لتنظيف الوجه اليومي.', 'زجاجة ٢٠٠ مل', 'تحط شوية على اليد وتغسل الوجه وتشطف بالماء.'),
+    S('s11', 'معجون أسنان', 45, 'body', 'معجون أسنان بالفلورايد.', 'أنبوبة ١٠٠ مل', 'مرتين في اليوم لمدة دقيقتين.'),
+    S('s12', 'مزيل عرق', 55, 'body', 'مزيل عرق يومي.', 'بخاخ ١٥٠ مل', 'يترش على المنطقة النضيفة مرة في اليوم.'),
+    S('s13', 'كريم لليدين', 60, 'body', 'كريم لترطيب اليدين.', 'أنبوبة ٧٥ مل', 'دهان بعد كل غسل لليدين.'),
+    S('s14', 'صابون طبي', 25, 'body', 'صابون لطيف للبشرة الحساسة.', 'قطعة ١٢٠ جرام', 'يستخدم للاستحمام اليومي.'),
+    S('s15', 'لوشن جسم', 90, 'body', 'لوشن مرطب للجسم.', 'زجاجة ٢٥٠ مل', 'دهان على الجسم بعد الاستحمام.'),
+    /* ---- فيتامينات ومكملات (8) ---- */
+    S('s16', 'فيتامين سي فوار', 60, 'vit', 'فوار فيتامين سي للمناعة.', 'أنبوبة ٢٠ قرص فوار', 'قرص في كوب ماء يوميًا.'),
+    S('s17', 'فيتامين د 5000', 90, 'vit', 'كبسولات فيتامين د.', 'علبة ٣٠ كبسولة', 'كبسولة يوميًا بعد الأكل.'),
+    S('s18', 'أوميجا 3', 150, 'vit', 'كبسولات زيت السمك.', 'علبة ٦٠ كبسولة', 'كبسولة أو كبسولتين يوميًا مع الأكل.'),
+    S('s19', 'حديد + فوليك', 70, 'vit', 'أقراص حديد مع فوليك أسيد.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الأكل.'),
+    S('s20', 'زنك 50 مجم', 65, 'vit', 'أقراص زنك للمناعة.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الأكل.'),
+    S('s21', 'كالسيوم + فيتامين د', 85, 'vit', 'أقراص كالسيوم للعظام.', 'علبة ٣٠ قرص', 'قرص يوميًا مع الأكل.'),
+    S('s22', 'سنتروم', 220, 'vit', 'فيتامينات متعددة للكبار.', 'علبة ٣٠ قرص', 'قرص يوميًا بعد الفطار.'),
+    S('s23', 'بيبي فيت نقط', 55, 'vit', 'نقط فيتامين للأطفال.', 'زجاجة ٣٠ مل مع قطارة', 'نقط حسب المكتوب على العلبة أو تعليمات الطبيب.'),
+    /* ---- مستلزمات طبية (19) ---- */
+    S('s24', 'شاش طبي 10×10', 15, 'medsup', 'شاش معقم للتنظيف والتغطية.', 'علبة ١٠ قطع مقاس ١٠×١٠ سم', 'تفتح الكيس، تحط الشاش على الجرح وتلزقه بلاصق طبي.'),
+    S('s25', 'قطن طبي 100 جم', 12, 'medsup', 'قطن معقم للتنظيف والتطهير.', 'كيس ١٠٠ جرام', 'تحط شوية قطن مع المطهر وتنضف المكان المصاب.'),
+    S('s26', 'شريط لاصق طبي', 20, 'medsup', 'لاصق لتثبيت الشاش والضمادات.', 'لفة ٢.٥ سم × ٥ متر', 'تقص طول مناسب وتلزقه فوق الشاش.'),
+    S('s27', 'بلاستر جروح', 18, 'medsup', 'بلاستر لتغطية الجروح الصغيرة.', 'علبة ٢٠ قطعة مقاسات مختلفة', 'تنضف الجرح وتنشفه وتحط البلاستر.'),
+    S('s28', 'رباط ضاغط مطاطي', 25, 'medsup', 'رباط مرن لتثبيت الضمادات.', 'لفة ١٠ سم × ٤ متر', 'تلفه حول المكان بضغط متوسط، مش ضيق.'),
+    S('s29', 'ضمادة سريعة للجروح', 22, 'medsup', 'ضمادة جاهزة للجروح الصغيرة.', 'علبة ١٠ قطع', 'تحطها على الجرح مباشرة وتضغط عليها شوية.'),
+    S('s30', 'بيتادين محلول', 35, 'medsup', 'مطهر للجروح والخدوش.', 'زجاجة ١٢٠ مل', 'تحط شوية على قطنة وتنضف الجرح مرة أو مرتين.'),
+    S('s31', 'كحول إيثيلي 70%', 25, 'medsup', 'مطهر للأسطح والجروح السطحية.', 'زجاجة ١ لتر', 'تحط على قطنة أو بخاخ وتنضف المكان.'),
+    S('s32', 'ديتول محلول', 45, 'medsup', 'مطهر للاستخدام المنزلي.', 'زجاجة ٥٠٠ مل', 'يتخفف بالماء حسب المكتوب على الزجاجة.'),
+    S('s33', 'أوكتينسيد محلول', 30, 'medsup', 'مطهر للجروح والفم.', 'زجاجة ١٠٠ مل', 'تحط على قطنة وتنضف الجرح.'),
+    S('s34', 'سافلون كريم مطهر', 40, 'medsup', 'كريم مطهر للجلد.', 'أنبوبة ٣٠ جرام', 'دهان رقيق على المكان المصاب مرة أو مرتين في اليوم.'),
+    S('s35', 'سرنجة 5 سم', 3, 'medsup', 'سرنجة معقمة للاستخدام مرة واحدة.', 'مقاس ٥ سم — قطعة', 'تستخدم مرة واحدة بس وتترمي في صندوق الأدوات الحادة.'),
+    S('s36', 'سرنجة أنسولين', 4, 'medsup', 'سرنجة معقمة بمقاس الأنسولين.', 'مقاس ١ سم — قطعة', 'تستخدم مرة واحدة مع كل جرعة.'),
+    S('s37', 'إبرة حقن معقمة', 2, 'medsup', 'إبرة معقمة للاستخدام مرة واحدة.', 'مقاس ٢٣ — قطعة', 'تتركب على السرنجة وتترمي بعد الاستخدام.'),
+    S('s38', 'كمامة طبية 3 طبقات', 35, 'medsup', 'كمامة ورقية للاستخدام اليومي.', 'علبة ٥٠ كمامة', 'تتلبس على الأنف والفم وتترمي بعد الاستخدام.'),
+    S('s39', 'قفازات لاتكس', 45, 'medsup', 'قفازات للاستخدام مرة واحدة.', 'علبة ١٠٠ قفاز', 'تلبس قبل التنظيف أو التعامل مع الجروح وتترمي بعدها.'),
+    S('s40', 'جوانتي منزلي كبير', 20, 'medsup', 'جوانتي سميك لتنظيف البيت.', 'زوج واحد', 'تلبسه وقت التنظيف وتغسله بعد كل استخدام.'),
+    S('s41', 'كمادة باردة فورية', 20, 'medsup', 'كمادة باردة للاستخدام مرة واحدة.', 'كيس واحد', 'تضغط على الكيس فيبرد، وبعدها تحطه على المكان.'),
+    S('s42', 'مقص طبي', 30, 'medsup', 'مقص صغير للاستخدام الطبي.', 'قطعة واحدة ١٤ سم', 'يتعقم قبل الاستخدام ويستخدم لقص الشاش واللاصق.'),
+    /* ---- أجهزة ومستلزمات أطفال (8) ---- */
+    S('s43', 'جهاز ضغط رقمي', 850, 'devices', 'جهاز لقياس الضغط في البيت.', 'جهاز واحد بكف وشاحن', 'تلبس الكف على الذراع، تضغط الزر، وتستنى النتيجة.'),
+    S('s44', 'جهاز قياس سكر', 550, 'devices', 'جهاز لقياس السكر في الدم في البيت.', 'جهاز مع ١٠ شرائط و٥ إبر', 'تحط شريط جديد، تاخد نقطة دم صغيرة، والجهاز يقرأ.'),
+    S('s45', 'ترمومتر رقمي', 120, 'devices', 'ميزان حرارة رقمي.', 'قطعة واحدة', 'تحطه تحت اللسان أو تحت الإبط وتستنى الصفارة.'),
+    S('s46', 'مقياس أكسجين', 400, 'devices', 'جهاز صغير لقياس نسبة الأكسجين في الدم.', 'قطعة واحدة', 'تحط إصبعك في الجهاز وتستنى ثواني للقراءة.'),
+    S('s47', 'حفاضات مقاس 3', 230, 'devices', 'حفاضات أطفال مقاس ٣.', 'كيس ٤٠ حفاضة', 'تتغير مع كل تبليل للحفاظ على جفاف الجلد.'),
+    S('s48', 'مناديل مبللة للأطفال', 45, 'devices', 'مناديل مبللة لتنظيف جلد الطفل.', 'علبة ٨٠ منديل', 'تستخدم للتنظيف السريع ثم تترمي.'),
+    S('s49', 'لبن أطفال 400 جم', 210, 'devices', 'لبن أطفال جاهز للتحضير.', 'علبة ٤٠٠ جرام', 'يتحضر بالماء المغلي المبرد حسب المكتوب على العلبة.'),
+    S('s50', 'ببرونة 250 مل', 150, 'devices', 'ببرونة للأطفال.', 'سعة ٢٥٠ مل', 'تتغسل وتتعقم قبل كل استخدام.')
   ];
 
   /* ============ أدوات مساعدة ============ */
@@ -733,10 +668,13 @@
       .replace(/[^\p{L}\p{N}]+/gu, ' ')
       .trim();
   }
+  function svgIco(key) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[key] || ICONS.pill) + '</svg>';
+  }
 
   /* ============ التخزين (في المتصفح بس) ============ */
-  var KEY = 'daa_demo_items_v1';
-  var store = { custom: [], over: {}, del: [] };
+  var KEY = 'daa_demo_v2';
+  var store = { custom: [], over: {}, del: [], offers: { sec: {}, item: {} } };
   function loadStore() {
     try {
       var raw = localStorage.getItem(KEY);
@@ -745,13 +683,15 @@
       store.custom = Array.isArray(o.custom) ? o.custom : [];
       store.over = o.over && typeof o.over === 'object' ? o.over : {};
       store.del = Array.isArray(o.del) ? o.del : [];
-    } catch (e) { store = { custom: [], over: {}, del: [] }; }
+      store.offers = o.offers && typeof o.offers === 'object' ? o.offers : { sec: {}, item: {} };
+      store.offers.sec = store.offers.sec || {};
+      store.offers.item = store.offers.item || {};
+    } catch (e) { store = { custom: [], over: {}, del: [], offers: { sec: {}, item: {} } }; }
   }
   function saveStore() {
     try { localStorage.setItem(KEY, JSON.stringify(store)); return true; }
     catch (e) { return false; }
   }
-
   function allItems() {
     var out = [];
     store.custom.forEach(function (it) { out.push(it); });
@@ -767,61 +707,92 @@
     return null;
   }
 
+  /* ============ العروض والخصومات ============ */
+  function pctFor(it) {
+    var o = store.offers;
+    if (o.item && o.item[it.id] != null) return Math.max(0, Math.min(90, +o.item[it.id] || 0));
+    if (o.sec && o.sec[it.cat] != null) return Math.max(0, Math.min(90, +o.sec[it.cat] || 0));
+    return 0;
+  }
+  function priceInfo(it) {
+    var pct = pctFor(it);
+    var base = Number(it.price) || 0;
+    var now = pct > 0 ? Math.max(1, Math.round(base * (100 - pct) / 100)) : base;
+    return { pct: pct, base: base, now: now };
+  }
+  function priceHTML(it) {
+    var p = priceInfo(it);
+    if (p.pct > 0) {
+      return '<div class="pr"><b>' + p.now + '</b><small>ج.م</small><s>' + p.base + '</s><em>مثال</em></div>';
+    }
+    return '<div class="pr"><b>' + p.base + '</b><small>ج.م</small><em>سعر مثال</em></div>';
+  }
+  function offersCount() {
+    return Object.keys(store.offers.sec || {}).length + Object.keys(store.offers.item || {}).length;
+  }
+
   /* ============ حالة الفلترة ============ */
-  var state = { q: '', type: 'all', cat: 'all' };
+  var state = { q: '', sec: 'all' };
 
   function thumbHTML(it) {
-    var c = CATS[it.cat] || { h: 170, i: 'pill' };
+    var c = SECTIONS[it.cat] || { h: 170, i: 'pill' };
     var style = ' style="--h:' + c.h + '"';
     if (it.img) return '<div class="thumb"' + style + '><img src="' + it.img + '" alt=""></div>';
     var letter = String(it.name || '').replace(/[^\u0621-\u064A]/g, '').charAt(0) || '؟';
-    return '<div class="thumb"' + style + '>'
-      + '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[c.i] || ICONS.pill) + '</svg>'
+    return '<div class="thumb"' + style + '>' + svgIco(c.i).replace('<svg ', '<svg class="ico" ')
       + '<span class="letter">' + esc(letter) + '</span></div>';
   }
-
   function cardHTML(it) {
+    var p = priceInfo(it);
     return '<button class="item" type="button" data-id="' + esc(it.id) + '">'
+      + (p.pct > 0 ? '<span class="badge-corner">خصم ' + p.pct + '%</span>' : '')
       + thumbHTML(it)
       + '<h3>' + esc(it.name) + '</h3>'
-      + '<div class="pr"><b>' + esc(it.price) + '</b><small>ج.م</small><em>سعر مثال</em></div>'
+      + priceHTML(it)
       + '</button>';
   }
-
-  function filtered() {
-    var q = norm(state.q);
+  function secItems(key, q) {
     return allItems().filter(function (it) {
-      if (state.type !== 'all' && it.type !== state.type) return false;
-      if (state.cat !== 'all' && it.cat !== state.cat) return false;
-      if (q) {
-        var cat = CATS[it.cat] ? CATS[it.cat].n : '';
-        if (norm(it.name + ' ' + cat).indexOf(q) === -1) return false;
-      }
-      return true;
+      if (it.cat !== key) return false;
+      if (!q) return true;
+      var secName = SECTIONS[key] ? SECTIONS[key].n : '';
+      return norm(it.name + ' ' + secName).indexOf(q) > -1;
     });
   }
-
-  function renderCatChips() {
-    var keys = Object.keys(CATS).filter(function (k) { return state.type === 'all' || CATS[k].t === state.type; });
-    if (state.cat !== 'all' && keys.indexOf(state.cat) === -1) state.cat = 'all';
-    var html = '<button class="chip" type="button" data-cat="all" aria-pressed="' + (state.cat === 'all') + '">كل الأقسام</button>';
-    keys.forEach(function (k) {
-      html += '<button class="chip" type="button" data-cat="' + k + '" aria-pressed="' + (state.cat === k) + '">' + esc(CATS[k].n) + '</button>';
+  function renderChips() {
+    var html = '<button class="chip" type="button" data-sec="all" aria-pressed="' + (state.sec === 'all') + '">'
+      + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>كل الأقسام</button>';
+    SEC_ORDER.forEach(function (k) {
+      html += '<button class="chip" type="button" data-sec="' + k + '" aria-pressed="' + (state.sec === k) + '">'
+        + svgIco(SECTIONS[k].i) + esc(SECTIONS[k].n) + '</button>';
     });
-    $('catChips').innerHTML = html;
+    $('secChips').innerHTML = html;
   }
-
   function render() {
-    var list = filtered();
-    var html = '';
-    for (var i = 0; i < list.length; i++) html += cardHTML(list[i]);
-    $('grid').innerHTML = html;
-    $('empty').hidden = list.length > 0;
-    $('count').textContent = list.length + ' صنف ظاهر من ' + allItems().length + ' · الأسعار أمثلة';
-    renderCatChips();
-    Array.prototype.forEach.call($('typeChips').children, function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-type') === state.type));
+    var q = norm(state.q);
+    var keys = state.sec === 'all' ? SEC_ORDER.slice() : [state.sec];
+    var html = '', shown = 0;
+    keys.forEach(function (k) {
+      var items = secItems(k, q);
+      if (!items.length) return;
+      shown += items.length;
+      var secPct = (store.offers.sec || {})[k] || 0;
+      html += '<div class="block"><div class="block-head">'
+        + '<span class="ico">' + svgIco(SECTIONS[k].i) + '</span>'
+        + '<h3>' + esc(SECTIONS[k].n) + '</h3>'
+        + '<span class="cnt">' + items.length + ' صنف</span>'
+        + (secPct ? '<span class="off">خصم ' + secPct + '% على القسم</span>' : '')
+        + '</div><div class="items">';
+      items.forEach(function (it) { html += cardHTML(it); });
+      html += '</div></div>';
     });
+    $('sections').innerHTML = html;
+    $('empty').hidden = shown > 0;
+    var total = allItems().length;
+    $('count').textContent = q || state.sec !== 'all'
+      ? (shown + ' صنف ظاهر من ' + total + ' · الأسعار أمثلة')
+      : (total + ' صنف في ' + SEC_ORDER.length + ' أقسام · الأسعار أمثلة');
+    renderChips();
     $('searchBox').classList.toggle('has-q', !!state.q);
   }
 
@@ -835,31 +806,30 @@
   function openSheet(id) {
     var it = byId(id);
     if (!it) return;
-    var c = CATS[it.cat] || { n: '', t: it.type };
+    var c = SECTIONS[it.cat] || { n: '', t: it.type };
+    var p = priceInfo(it);
+    var priceBlock = '<div class="pr"><b>' + p.now + '</b><small>ج.م</small>'
+      + (p.pct > 0 ? '<s>' + p.base + '</s><em class="off-badge">خصم ' + p.pct + '%</em>' : '<em>سعر مثال</em>')
+      + '</div>';
     var html = '<div class="sheet-head">' + thumbHTML(it)
       + '<div><span class="kind">' + (it.type === 'med' ? 'دوا' : 'مستلزمات') + (c.n ? ' · ' + esc(c.n) : '') + '</span>'
-      + '<h2 id="sheetTitle">' + esc(it.name) + '</h2>'
-      + '<div class="pr"><b>' + esc(it.price) + '</b><small>ج.م</small><em>سعر مثال</em></div></div></div>';
+      + '<h2 id="sheetTitle">' + esc(it.name) + '</h2>' + priceBlock + '</div></div>';
 
     if (it.type === 'med') {
       html += '<div class="sample-banner">' + WARN + '<span>نص تجريبي — كل التفاصيل اللي تحت أمثلة للعرض بس، ومش إرشاد طبي ولا جرعات حقيقية. المرجع دايمًا العلبة أو الصيدلي أو الدكتور.</span></div>';
       html += '<div class="fields">'
-        + frow('وصف قصير', it.desc)
-        + frow('الجرعة', it.dose)
-        + frow('الأعراض الجانبية', it.se)
-        + frow('مين ممنوع ياخده', it.no)
-        + frow('أقصى حد في اليوم', it.max)
+        + frow('وصف قصير', it.desc) + frow('الجرعة', it.dose) + frow('الأعراض الجانبية', it.se)
+        + frow('مين ممنوع ياخده', it.no) + frow('أقصى حد في اليوم', it.max)
         + '</div>';
     } else {
       html += '<div class="sample-banner">' + WARN + '<span>نص تجريبي — الوصف والمقاس وطريقة الاستخدام أمثلة للعرض بس. التفاصيل الحقيقية بتتأكد من الصيدلية.</span></div>';
       html += '<div class="fields">'
-        + frow('وصف', it.desc)
-        + frow('المقاس أو الكمية', it.size)
-        + frow('طريقة الاستخدام', it.use)
+        + frow('وصف', it.desc) + frow('المقاس أو الكمية', it.size) + frow('طريقة الاستخدام', it.use)
         + '</div>';
     }
     html += '<div class="sheet-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>'
-      + '<span>السعر ده مثال توضيحي، مش سعر الصيدلية. الصفحة دي مش بتسجل طلب ولا بتبعت أي بيانات.</span></div>';
+      + '<span>' + (p.pct > 0 ? 'السعر المخفّض والعرض أمثلة توضيحية. ' : 'السعر ده مثال توضيحي، مش سعر الصيدلية. ')
+      + 'الصفحة دي مش بتسجل طلب ولا بتبعت أي بيانات.</span></div>';
 
     $('sheetBody').innerHTML = html;
     $('sheetWrap').classList.add('open');
@@ -882,7 +852,7 @@
     t.classList.toggle('bad', !!bad);
     t.classList.add('show');
     clearTimeout(toast._t);
-    toast._t = setTimeout(function () { t.classList.remove('show'); }, 3200);
+    toast._t = setTimeout(function () { t.classList.remove('show'); }, 3400);
   }
   function admType() {
     var r = document.querySelector('#admType input:checked');
@@ -890,15 +860,14 @@
   }
   function fillCats() {
     var t = admType();
-    var keys = Object.keys(CATS).filter(function (k) { return CATS[k].t === t; });
-    $('admCat').innerHTML = keys.map(function (k) { return '<option value="' + k + '">' + esc(CATS[k].n) + '</option>'; }).join('');
+    var keys = SEC_ORDER.filter(function (k) { return SECTIONS[k].t === t; });
+    $('admCat').innerHTML = keys.map(function (k) { return '<option value="' + k + '">' + esc(SECTIONS[k].n) + '</option>'; }).join('');
     $('admMedFields').hidden = t !== 'med';
     $('admSupFields').hidden = t !== 'sup';
   }
   function admResetForm() {
     $('admId').value = '';
-    $('admName').value = '';
-    $('admPrice').value = '';
+    $('admName').value = ''; $('admPrice').value = '';
     $('admDesc').value = ''; $('admDesc2').value = '';
     $('admDose').value = ''; $('admSe').value = ''; $('admNo').value = ''; $('admMax').value = '';
     $('admSize').value = ''; $('admUse').value = '';
@@ -909,19 +878,54 @@
     $('admCancel').hidden = true;
     $('admFormTitle').textContent = 'ضيف صنف جديد';
   }
-  function admRenderList() {
+  function renderStats() {
     var list = allItems();
-    $('admCount').textContent = list.length;
+    var secs = {};
+    list.forEach(function (it) { secs[it.cat] = 1; });
+    $('stItems').textContent = list.length;
+    $('stSecs').textContent = Object.keys(secs).length;
+    $('stOffers').textContent = offersCount();
+  }
+  function renderOffers() {
+    var list = allItems();
     var html = '';
-    list.forEach(function (it) {
-      var c = CATS[it.cat] || { n: '' };
-      html += '<div class="adm-row">' + thumbHTML(it)
-        + '<div class="nm">' + esc(it.name) + '<small>' + (it.type === 'med' ? 'دوا' : 'مستلزمات') + (c.n ? ' · ' + esc(c.n) : '') + ' · ' + esc(it.price) + ' ج.م (مثال)</small></div>'
-        + '<button class="mini" type="button" data-edit="' + esc(it.id) + '">تعديل</button>'
-        + '<button class="mini del" type="button" data-del="' + esc(it.id) + '">حذف</button>'
+    SEC_ORDER.forEach(function (k) {
+      var pct = (store.offers.sec || {})[k] || '';
+      var cnt = list.filter(function (it) { return it.cat === k; }).length;
+      html += '<div class="off-row' + (pct ? ' on' : '') + '">'
+        + '<div class="nm">' + esc(SECTIONS[k].n) + '<small>' + cnt + ' صنف</small></div>'
+        + '<input type="number" min="0" max="90" step="5" value="' + (pct || '') + '" placeholder="%" data-secpct="' + k + '" aria-label="نسبة الخصم على قسم ' + esc(SECTIONS[k].n) + '">'
+        + '<button class="mini' + (pct ? ' on' : '') + '" type="button" data-secapply="' + k + '">طبّق</button>'
+        + (pct ? '<button class="mini del" type="button" data-secclear="' + k + '">شيل</button>' : '')
         + '</div>';
     });
-    $('admList').innerHTML = html;
+    $('offList').innerHTML = html;
+  }
+  function renderAdmList() {
+    var q = norm($('admQ').value);
+    var list = allItems().filter(function (it) { return !q || norm(it.name).indexOf(q) > -1; });
+    var html = '';
+    list.forEach(function (it) {
+      var c = SECTIONS[it.cat] || { n: '' };
+      var p = priceInfo(it);
+      var priceLine = p.pct > 0
+        ? '<s>' + p.base + ' ج.م</s> <span class="d">' + p.now + ' ج.م · خصم ' + p.pct + '%</span>'
+        : p.base + ' ج.م (مثال)';
+      var itemPct = (store.offers.item || {})[it.id] || '';
+      html += '<div class="adm-row">' + thumbHTML(it)
+        + '<div class="nm">' + esc(it.name) + '<small>' + (it.type === 'med' ? 'دوا' : 'مستلزمات') + (c.n ? ' · ' + esc(c.n) : '') + ' · ' + priceLine + '</small></div>'
+        + '<button class="mini off" type="button" data-disc="' + esc(it.id) + '">خصم</button>'
+        + '<button class="mini" type="button" data-edit="' + esc(it.id) + '">تعديل</button>'
+        + '<button class="mini del" type="button" data-del="' + esc(it.id) + '">حذف</button>'
+        + '<div class="adm-disc" id="disc-' + esc(it.id) + '">'
+        + '<span style="font-size:12px;font-weight:700">خصم على الصنف ده:</span>'
+        + '<input type="number" min="0" max="90" step="5" value="' + (itemPct || '') + '" placeholder="%" id="dp-' + esc(it.id) + '">'
+        + '<button class="mini on" type="button" data-discapply="' + esc(it.id) + '">طبّق</button>'
+        + '<button class="mini del" type="button" data-discclear="' + esc(it.id) + '">شيل</button>'
+        + '</div></div>';
+    });
+    $('admList').innerHTML = html || '<div class="empty">مفيش صنف بالاسم ده.</div>';
+    renderStats();
   }
   function admEdit(id) {
     var it = byId(id);
@@ -932,7 +936,7 @@
     var radio = document.querySelector('#admType input[value="' + it.type + '"]');
     if (radio) radio.checked = true;
     fillCats();
-    if (it.cat && CATS[it.cat]) $('admCat').value = it.cat;
+    if (it.cat && SECTIONS[it.cat]) $('admCat').value = it.cat;
     if (it.type === 'med') {
       $('admDesc').value = it.desc || ''; $('admDose').value = it.dose || '';
       $('admSe').value = it.se || ''; $('admNo').value = it.no || ''; $('admMax').value = it.max || '';
@@ -956,14 +960,30 @@
       delete store.over[id];
       if (store.del.indexOf(id) === -1) store.del.push(id);
     }
+    if (store.offers.item) delete store.offers.item[id];
     if (!saveStore()) toast('المتصفح مش قادر يحفظ التغيير.', true);
-    render(); admRenderList();
+    render(); renderOffers(); renderAdmList();
     toast('الصنف اتشال من الموقع.');
     if ($('admId').value === id) admResetForm();
   }
+  function setSectionOffer(k, pct) {
+    if (pct == null || isNaN(pct) || pct <= 0) { delete store.offers.sec[k]; }
+    else store.offers.sec[k] = Math.min(90, Math.round(pct));
+    if (!saveStore()) toast('المتصفح مش قادر يحفظ الخصم.', true);
+    render(); renderOffers(); renderAdmList();
+    toast(pct > 0 ? ('خصم ' + Math.round(pct) + '% اتطبق على قسم ' + SECTIONS[k].n + ' وظهر في الموقع.') : 'الخصم اتشال من القسم.');
+  }
+  function setItemOffer(id, pct) {
+    var it = byId(id);
+    if (pct == null || isNaN(pct) || pct <= 0) { delete store.offers.item[id]; }
+    else store.offers.item[id] = Math.min(90, Math.round(pct));
+    if (!saveStore()) toast('المتصفح مش قادر يحفظ الخصم.', true);
+    render(); renderOffers(); renderAdmList();
+    toast(pct > 0 ? ('خصم ' + Math.round(pct) + '% اتطبق على ' + (it ? it.name : 'الصنف') + ' وظهر في الموقع.') : 'الخصم اتشال من الصنف.');
+  }
 
   /* ============ ربط الأحداث ============ */
-  $('grid').addEventListener('click', function (e) {
+  $('sections').addEventListener('click', function (e) {
     var btn = e.target.closest('.item');
     if (btn) openSheet(btn.getAttribute('data-id'));
   });
@@ -972,20 +992,12 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('sheetWrap').classList.contains('open')) closeSheet();
   });
-
   $('q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
   $('qClear').addEventListener('click', function () { $('q').value = ''; state.q = ''; render(); $('q').focus(); });
-  $('typeChips').addEventListener('click', function (e) {
+  $('secChips').addEventListener('click', function (e) {
     var b = e.target.closest('.chip');
     if (!b) return;
-    state.type = b.getAttribute('data-type');
-    state.cat = 'all';
-    render();
-  });
-  $('catChips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    state.cat = b.getAttribute('data-cat');
+    state.sec = b.getAttribute('data-sec');
     render();
   });
 
@@ -1015,16 +1027,32 @@
 
   document.querySelectorAll('#admType input').forEach(function (r) { r.addEventListener('change', fillCats); });
   $('admCancel').addEventListener('click', admResetForm);
-  $('admReset').addEventListener('click', function () {
-    store = { custom: [], over: {}, del: [] };
-    try { localStorage.removeItem(KEY); } catch (e) {}
-    admResetForm(); render(); admRenderList();
-    toast('رجّعنا الأصناف التجريبية زي الأول.');
+  $('admQ').addEventListener('input', renderAdmList);
+  $('offList').addEventListener('click', function (e) {
+    var ap = e.target.closest('[data-secapply]'), cl = e.target.closest('[data-secclear]');
+    if (ap) {
+      var k = ap.getAttribute('data-secapply');
+      var inp = document.querySelector('[data-secpct="' + k + '"]');
+      setSectionOffer(k, inp ? Number(inp.value) : 0);
+    }
+    if (cl) setSectionOffer(cl.getAttribute('data-secclear'), 0);
   });
   $('admList').addEventListener('click', function (e) {
-    var ed = e.target.closest('[data-edit]'), dl = e.target.closest('[data-del]');
+    var ed = e.target.closest('[data-edit]'), dl = e.target.closest('[data-del]'),
+        dc = e.target.closest('[data-disc]'), da = e.target.closest('[data-discapply]'),
+        dcl = e.target.closest('[data-discclear]');
     if (ed) admEdit(ed.getAttribute('data-edit'));
     if (dl) admDelete(dl.getAttribute('data-del'));
+    if (dc) {
+      var box = $('disc-' + dc.getAttribute('data-disc'));
+      if (box) box.classList.toggle('show');
+    }
+    if (da) {
+      var id = da.getAttribute('data-discapply');
+      var i2 = $('dp-' + id);
+      setItemOffer(id, i2 ? Number(i2.value) : 0);
+    }
+    if (dcl) setItemOffer(dcl.getAttribute('data-discclear'), 0);
   });
 
   $('admForm').addEventListener('submit', function (e) {
@@ -1032,12 +1060,11 @@
     var name = $('admName').value.trim();
     var price = String($('admPrice').value).trim();
     var type = admType();
-    var cat = $('admCat').value || (type === 'med' ? 'pain' : 'gauze');
+    var cat = $('admCat').value || (type === 'med' ? 'paincold' : 'hair');
     if (name.length < 2) { toast('اكتب اسم الصنف الأول.', true); $('admName').focus(); return; }
     if (price === '' || isNaN(Number(price)) || Number(price) < 0) { toast('اكتب سعر صح.', true); $('admPrice').focus(); return; }
     var desc = type === 'med' ? $('admDesc').value.trim() : $('admDesc2').value.trim();
     if (desc.length < 2) { toast('اكتب وصف قصير للصنف.', true); return; }
-
     var item = { id: '', type: type, name: name, price: Number(price), cat: cat, img: admImg || '' };
     if (type === 'med') {
       item.desc = desc; item.dose = $('admDose').value.trim(); item.se = $('admSe').value.trim();
@@ -1045,31 +1072,24 @@
     } else {
       item.desc = desc; item.size = $('admSize').value.trim(); item.use = $('admUse').value.trim();
     }
-
     var editing = $('admId').value;
     if (editing) {
       item.id = editing;
       var isCustom = store.custom.some(function (it) { return it.id === editing; });
-      if (isCustom) {
-        store.custom = store.custom.map(function (it) { return it.id === editing ? item : it; });
-      } else {
-        store.over[editing] = item;
-      }
+      if (isCustom) store.custom = store.custom.map(function (it) { return it.id === editing ? item : it; });
+      else store.over[editing] = item;
     } else {
       item.id = 'c' + Date.now().toString(36);
       store.custom.unshift(item);
     }
-    if (!saveStore()) {
-      toast('المتصفح مش قادر يحفظ (ممكن الصور كتير). جرّب تشيل أصناف أو صورة أصغر.', true);
-      return;
-    }
+    if (!saveStore()) { toast('المتصفح مش قادر يحفظ (ممكن الصور كتير). جرّب تشيل أصناف أو صورة أصغر.', true); return; }
     var wasEditing = !!editing;
-    admResetForm(); render(); admRenderList();
+    admResetForm();
     state.q = ''; $('q').value = '';
-    toast(wasEditing ? 'التعديل اتحفظ وظهر في الموقع.' : 'الصنف اتضاف وظهر في شبكة الأصناف فوق.');
-    if (!wasEditing) {
-      $('items').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    if (!wasEditing) state.sec = 'all';
+    render(); renderOffers(); renderAdmList();
+    toast(wasEditing ? 'التعديل اتحفظ وظهر في الموقع.' : 'الصنف اتضاف وظهر في الموقع فوق.');
+    if (!wasEditing) $('items').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
   /* ============ معاينة الطلب (محلية بس) ============ */
@@ -1095,16 +1115,14 @@
 
   /* ============ حالة الفتح ============ */
   (function clock() {
-    var OPEN = 9, CLOSE = 24;
-    var t;
+    var OPEN = 9, CLOSE = 24, t;
     try {
       var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Cairo', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
       var h = 0, m = 0;
       parts.forEach(function (p) { if (p.type === 'hour') h = parseInt(p.value, 10) % 24; if (p.type === 'minute') m = parseInt(p.value, 10); });
       t = h + m / 60;
     } catch (e) { t = new Date().getHours(); }
-    var open = t >= OPEN && t < CLOSE;
-    if (open) { $('statusText').textContent = 'مفتوح الآن'; }
+    if (t >= OPEN && t < CLOSE) { $('statusText').textContent = 'مفتوح الآن'; }
     else { $('statusText').textContent = 'مقفول دلوقتي · بيفتح 9 ص'; $('dot').className = 'dot off'; }
   })();
 
@@ -1112,7 +1130,8 @@
   loadStore();
   fillCats();
   render();
-  admRenderList();
+  renderOffers();
+  renderAdmList();
   (function deepLink() {
     var h = location.hash || '';
     if (h.indexOf('#i-') === 0) openSheet(decodeURIComponent(h.slice(3)));
